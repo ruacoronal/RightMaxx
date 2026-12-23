@@ -42,6 +42,10 @@ Office dönüştürmeleri Word, Excel ya da PowerPoint'i görünmez açtığı i
 Dönüştürmeler özgün dosyanın üzerine yazmaz, yanına yenisini koyar. Metin dosyaları yerinde değişir; önceki halleri
 `RightMaxx\veri\yedek` içinde durur. Taşıma ve adlandırma "geri al" ile döner.
 
+## Lisans
+
+[MIT](LICENSE)
+
 ## Komutlar
 
 ### Resim

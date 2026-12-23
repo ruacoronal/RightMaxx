@@ -42,6 +42,10 @@ Office conversions open Word, Excel or PowerPoint invisibly, so they can take 10
 Conversions never overwrite the original; the new file goes next to it. Text files are changed in place, and earlier versions are kept in
 `RightMaxx\veri\yedek`. Moves and renames can be undone.
 
+## License
+
+[MIT](LICENSE)
+
 ## Commands
 
 ### Image
