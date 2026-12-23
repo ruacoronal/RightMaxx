@@ -1,0 +1,610 @@
+Resim	Image
+Dönüştür	Convert
+ICO (çok boyutlu simge)	ICO (multi-size icon)
+Boyutlandır	Resize
+2 kat büyüt	Enlarge 2x
+%75	75%
+%50	50%
+%25	25%
+En fazla 3840 px	Max 3840 px
+En fazla 1920 px	Max 1920 px
+En fazla 1280 px	Max 1280 px
+En fazla 800 px	Max 800 px
+Küçük resim (256 px)	Thumbnail (256 px)
+Özel...	Custom...
+Sosyal medya ölçüsü	Social media size
+Kare gönderi (1080x1080)	Square post (1080x1080)
+Dikey gönderi (1080x1350)	Portrait post (1080x1350)
+Hikâye / Reels (1080x1920)	Story / Reels (1080x1920)
+YouTube kapağı (1280x720)	YouTube thumbnail (1280x720)
+Paylaşım görseli (1200x630)	Share image (1200x630)
+Kapak fotoğrafı (1500x500)	Cover photo (1500x500)
+Bulanık zeminle kareye tamamla	Pad to square with blurred background
+Bulanık zeminle 9:16 yap	Make 9:16 with blurred background
+Bulanık zeminle 16:9 yap	Make 16:9 with blurred background
+Döndür ve çevir	Rotate and flip
+Sağa 90°	Right 90°
+Sola 90°	Left 90°
+Yatay çevir	Flip horizontally
+Dikey çevir	Flip vertically
+Kırp	Crop
+Kare (ortadan)	Square (centre)
+9:16 (hikâye)	9:16 (story)
+4:5 (gönderi)	4:5 (post)
+Kenar boşluklarını kırp	Trim empty borders
+Kareye tamamla (beyaz zemin)	Pad to square (white background)
+3 parçaya böl (yan yana)	Split into 3 (side by side)
+4 parçaya böl (2x2)	Split into 4 (2x2)
+9 parçaya böl (3x3)	Split into 9 (3x3)
+Efekt	Effect
+Otomatik düzelt (renk ve ışık)	Auto fix (colour and light)
+Taranmış belge gibi yap	Make it look scanned
+Keskinleştir	Sharpen
+Renkleri canlandır	Boost colours
+Siyah beyaz	Black and white
+Sepya	Sepia
+Negatif	Invert colours
+Parlaklık artır	Increase brightness
+Kontrast artır	Increase contrast
+Bulanıklaştır	Blur
+Sıcak tonlar	Warm tones
+Soğuk tonlar	Cool tones
+Kenarları karart (vinyet)	Darken edges (vignette)
+Mozaikle	Pixelate
+Köşeleri yuvarlat	Round corners
+Çerçeve ekle	Add border
+Polaroid çerçeve	Polaroid frame
+Gölge ekle	Add shadow
+Beyaz zemini saydam yap	Make white background transparent
+Sıkıştır (kalite 80)	Compress (quality 80)
+Güçlü sıkıştır (kalite 60)	Compress more (quality 60)
+Hedef boyuta indir (KB)...	Shrink to target size (KB)...
+PNG küçült (256 renk)	Shrink PNG (256 colours)
+Birleştir ve üret	Combine and create
+Filigran yaz...	Add text watermark...
+Logo ekle...	Add logo...
+Yan yana birleştir	Join side by side
+Alt alta birleştir	Join top to bottom
+Kolaj (ızgara) yap	Make a collage (grid)
+Tek PDF yap	Make one PDF
+Resimlerden GIF animasyonu	GIF animation from images
+Favicon seti üret (16-512 px)	Create favicon set (16-512 px)
+Oku ve incele	Read and inspect
+İçindeki yazıyı panoya al (OCR)	Copy text in image (OCR)
+İçindeki yazıyı .txt yap (OCR)	Save text in image as .txt (OCR)
+Baskın renkleri kopyala	Copy dominant colours
+Renk paleti resmi yap	Create colour palette image
+QR kodu oku	Read QR code
+İki resmin farkını göster	Show difference between two images
+EXIF/konum bilgisini temizle	Remove EXIF/location data
+Resim bilgileri	Image details
+Masaüstü arka planı yap	Set as desktop background
+MP4 (H.264, her yerde açılır)	MP4 (H.264, plays everywhere)
+MP4 (ekran kartıyla, hızlı)	MP4 (graphics card, fast)
+MP4 (H.265, küçük dosya)	MP4 (H.265, small file)
+MKV (yeniden kodlamadan)	MKV (no re-encoding)
+GIF: seçtiğin aralık...	GIF: chosen range...
+Hareketli WebP	Animated WebP
+Sıkıştır	Compress
+Hafif	Light
+Orta	Medium
+Güçlü	Strong
+16 MB altı (WhatsApp)	Under 16 MB (WhatsApp)
+25 MB altı (e-posta)	Under 25 MB (email)
+Hedef boyut (MB)...	Target size (MB)...
+Çözünürlük	Resolution
+Dikey 9:16 (ortadan kırp)	Vertical 9:16 (centre crop)
+Dikey 9:16 (bulanık zemin)	Vertical 9:16 (blurred background)
+Siyah kenarları kırp	Crop black bars
+30 fps yap	Make 30 fps
+60 fps'e akıcılaştır (yavaş)	Smooth to 60 fps (slow)
+Hız	Speed
+Döndür	Rotate
+Görüntüyü iyileştir	Improve picture
+Titreşimi gider	Stabilise
+Gürültüyü azalt	Reduce noise
+Aydınlat	Brighten
+Kes ve birleştir	Trim and join
+Kes (başlangıç - bitiş)...	Trim (start - end)...
+Birleştir	Join
+Eşit parçalara böl...	Split into equal parts...
+Saniyeye göre böl	Split by seconds
+30 saniyelik parçalar	30-second parts
+60 saniyelik parçalar	60-second parts
+Tersten oynat	Play in reverse
+Bumerang yap	Make boomerang
+Döngüye al...	Loop...
+Yazı ekle...	Add text...
+Ses	Audio
+Sesi çıkar: MP3	Extract audio: MP3
+Sesi çıkar: WAV	Extract audio: WAV
+Sessiz yap	Mute
+Ses düzeyini eşitle	Normalise volume
+Sesi değiştir...	Replace audio...
+Kare ve altyazı	Frames and subtitles
+Kapak karesi al (JPG)	Save cover frame (JPG)
+Son kareyi al (JPG)	Save last frame (JPG)
+Her sahneden kare al	Save a frame from each scene
+Her saniyeden kare al	Save a frame every second
+Önizleme tablosu (4x4)	Contact sheet (4x4)
+Altyazıyı göm (aynı adlı .srt)	Burn in subtitles (.srt with same name)
+Altyazıyı iz olarak ekle (.srt)	Add subtitles as a track (.srt)
+Altyazıyı .srt olarak çıkar	Extract subtitles as .srt
+Etiket ve konum bilgisini sil	Remove tags and location data
+Video bilgileri	Video details
+MP3 (128 kbps, küçük)	MP3 (128 kbps, small)
+Zil sesi yap (30 sn, .m4r)	Make ringtone (30 s, .m4r)
+Düzenle	Edit
+Sessizliklerden böl	Split at silences
+Temizle ve güçlendir	Clean up and enhance
+Konuşmayı netleştir	Make speech clearer
+Bası güçlendir	Boost bass
+Tizi güçlendir	Boost treble
+Vokali kıs (karaoke)	Reduce vocals (karaoke)
+Hız ve perde	Speed and pitch
+Perdeyi 2 yarım ton yükselt	Raise pitch by 2 semitones
+Perdeyi 2 yarım ton indir	Lower pitch by 2 semitones
+Tersten çal	Play backwards
+Sesi yükselt (+6 dB)	Increase volume (+6 dB)
+Baştaki/sondaki sessizliği at	Trim silence at start/end
+Tek kanala (mono) indir	Convert to mono
+Yumuşak giriş/çıkış ekle	Add fade in/out
+Etiket ve görsel	Tags and artwork
+Etiketleri yaz (başlık, sanatçı)...	Write tags (title, artist)...
+Etikete göre adlandır	Rename from tags
+Kapak resmini çıkar	Extract cover art
+Etiketleri sil	Remove tags
+Ses dalgası resmi	Waveform image
+Spektrum resmi	Spectrum image
+Dalgalı video yap	Make waveform video
+Ses bilgileri	Audio details
+Sayfalara ayır	Split into pages
+Sayfa aralığı çıkar...	Extract page range...
+Sayfa sil...	Delete pages...
+Her N sayfada bir böl...	Split every N pages...
+Sayfa düzeni	Page layout
+Sağa döndür	Rotate right
+Sola döndür	Rotate left
+Baş aşağı çevir	Turn upside down
+Sırayı ters çevir	Reverse page order
+Yalnız tek sayfalar	Odd pages only
+Yalnız çift sayfalar	Even pages only
+Hepsini A4 yap	Make all pages A4
+Yaprağa 2 sayfa	2 pages per sheet
+Yaprağa 4 sayfa	4 pages per sheet
+Sayfa numarası ekle	Add page numbers
+Küçült	Shrink
+Sıkıştır (dengeli)	Compress (balanced)
+Sıkıştır (en küçük)	Compress (smallest)
+Gri tonlamaya çevir	Convert to greyscale
+PNG sayfalar	PNG pages
+JPG sayfalar	JPG pages
+Metne çevir (.txt)	Convert to text (.txt)
+Tek uzun resim yap	Make one long image
+Taranmış PDF'yi oku (OCR)	Read scanned PDF (OCR)
+Parola	Password
+Parola koy...	Set password...
+Parolayı kaldır (parolayı bilerek)...	Remove password (you must know it)...
+PDF bilgileri	PDF details
+PDF yap	Make PDF
+Metnini çıkar (.txt)	Extract text (.txt)
+İçindeki resimleri çıkar	Extract images
+Belgeleri birleştir	Merge documents
+Yeni biçime çevir (.docx, .xlsx, .pptx)	Convert to new format (.docx, .xlsx, .pptx)
+HTML sayfası yap	Make HTML page
+Sayfaları CSV yap	Save sheets as CSV
+Slaytları PNG yap	Save slides as PNG
+Bilgi	Information
+Belge bilgileri	Document details
+Yazan ve kurum bilgisini sil	Remove author and company data
+Metin	Text
+Kodlama ve satır sonu	Encoding and line endings
+UTF-8 yap	Convert to UTF-8
+UTF-8 (BOM) yap	Convert to UTF-8 (BOM)
+Windows-1254 yap	Convert to Windows-1254
+Satır sonu: Windows (CRLF)	Line endings: Windows (CRLF)
+Satır sonu: Unix (LF)	Line endings: Unix (LF)
+Sekme → 4 boşluk	Tab → 4 spaces
+Satır işlemleri	Line tools
+A-Z sırala	Sort A-Z
+Z-A sırala	Sort Z-A
+Yinelenen satırları sil	Remove duplicate lines
+Boş satırları sil	Remove blank lines
+Satır sonu boşluklarını sil	Remove trailing spaces
+Satırları ters çevir	Reverse lines
+Satır numarası ekle	Add line numbers
+Karıştır	Shuffle
+Her satırın başına ekle...	Add to start of each line...
+Her satırın sonuna ekle...	Add to end of each line...
+Harf ve karakter	Letters and characters
+BÜYÜK HARF	UPPER CASE
+küçük harf	lower case
+Her Kelime Büyük	Title Case
+Türkçe karakterleri sadeleştir	Simplify Turkish characters
+Fazla boşlukları sil	Remove extra spaces
+Satırları URL için kodla	URL-encode lines
+URL kodunu çöz	URL-decode
+HTML için kaçışla	Escape for HTML
+HTML kaçışlarını çöz	Unescape HTML
+İçinden çıkar	Extract from text
+E-posta adresleri	Email addresses
+Web adresleri	Web addresses
+Telefon numaraları	Phone numbers
+IP adresleri	IP addresses
+Hata satırları	Error lines
+En sık geçen kelimeler	Most common words
+Bul ve değiştir...	Find and replace...
+Regex ile değiştir...	Replace with regex...
+Metin içinde ara...	Search in text...
+İstatistik (satır/kelime/harf)	Statistics (lines/words/letters)
+Dosya	File
+Tek dosyada birleştir	Merge into one file
+Satır sayısına göre böl...	Split by line count...
+İki dosyanın farkını göster	Show difference between two files
+Veri biçimleri	Data formats
+JSON: güzelleştir	JSON: prettify
+JSON: küçült	JSON: minify
+JSON: doğrula	JSON: validate
+CSV → Markdown tablosu	CSV → Markdown table
+CSV: Excel'de düzgün açılsın	CSV: make it open correctly in Excel
+CSV: sütun özeti	CSV: column summary
+XML: güzelleştir	XML: prettify
+Base64 çöz	Decode Base64
+Arşiv	Archive
+Buraya çıkar	Extract here
+Kendi klasörüne çıkar	Extract to its own folder
+Şuraya çıkar...	Extract to...
+Parolalı çıkar...	Extract with password...
+Çıkar ve arşivi çöpe at	Extract and recycle the archive
+İçeriğini listele	List contents
+Bozuk mu, sına	Test for damage
+Çalıştır	Run
+Terminalde çalıştır	Run in terminal
+Burada aç	Open here
+Terminal (yönetici)	Terminal (administrator)
+Komut İstemi	Command Prompt
+Düzenleyicide aç	Open in editor
+VS Code ile aç	Open with VS Code
+Notepad++ ile aç	Open with Notepad++
+VS Code'da farkını göster	Compare in VS Code
+Not Defteri ile aç	Open with Notepad
+Tarayıcıda aç	Open in browser
+Onaltılık (hex) görüntüle	View as hex
+Konum	Location
+Yeni pencerede aç	Open in new window
+Dosyanın konumunu göster	Show file location
+Kısayolun hedefine git	Go to shortcut target
+Everything ile burada ara	Search here with Everything
+Yönetici olarak çalıştır	Run as administrator
+Başka kullanıcı olarak çalıştır	Run as another user
+Argümanla çalıştır...	Run with arguments...
+Kopyala	Copy
+Tam yol	Full path
+Tam yol (tırnaklı)	Full path (quoted)
+Dosya adı	File name
+Uzantısız ad	Name without extension
+Bulunduğu klasörün yolu	Path of parent folder
+Yol biçimleri	Path formats
+Yol: eğik çizgi (C:/...)	Path: forward slashes (C:/...)
+Yol: WSL (/mnt/c/...)	Path: WSL (/mnt/c/...)
+Yol: kaçışlı (C:\\...)	Path: escaped (C:\\...)
+Yol: file:/// adresi	Path: file:/// address
+Markdown bağlantısı	Markdown link
+HTML bağlantısı	HTML link
+İçerik	Contents
+Dosya içeriği (metin)	File contents (text)
+Görselin kendisi	The image itself
+Liste olarak	As a list
+Ad + boyut + tarih listesi	List of name + size + date
+JSON dizisi olarak	As JSON array
+Klasör ağacı	Folder tree
+Klasördeki adların listesi	List of names in folder
+Yeni oluştur	Create new
+Bugünün tarihli klasörü	Folder with today's date
+Numaralı klasör serisi...	Numbered folder series...
+Listeden klasörler (panodan)	Folders from a list (clipboard)
+Yıl/ay klasörleri (12 ay)	Year/month folders (12 months)
+İç içe klasör yolu...	Nested folder path...
+Panodan	From clipboard
+Panodaki metinden dosya	File from clipboard text
+Panodaki görselden PNG	PNG from clipboard image
+Panodaki adresten kısayol	Shortcut from clipboard address
+Panodaki metinden QR kod	QR code from clipboard text
+Wi-Fi paylaşım QR kodu...	Wi-Fi sharing QR code...
+Boş dosya...	Empty file...
+Metin (.txt)	Text (.txt)
+HTML sayfası	HTML page
+Python betiği	Python script
+PowerShell betiği	PowerShell script
+Kabuk betiği (.sh)	Shell script (.sh)
+Toplu iş (.bat)	Batch file (.bat)
+Diğer dosyalar	Other files
+MIT lisansı	MIT licence
+Proje iskeleti	Project skeleton
+Proje iskeleti: web	Project skeleton: web
+Proje iskeleti: Python	Project skeleton: Python
+Proje iskeleti: Node.js	Project skeleton: Node.js
+Proje iskeleti: tarayıcı eklentisi	Project skeleton: browser extension
+Pano ve üret	Clipboard and generate
+Panodaki metin	Clipboard text
+Biçimsiz metne çevir	Convert to plain text
+Web uyumlu yap (slug)	Make web-friendly (slug)
+Boşlukları temizle	Clean up spaces
+Tek satır yap	Make single line
+Tırnaklı liste yap ('a', 'b')	Make quoted list ('a', 'b')
+Satırları A-Z sırala	Sort lines A-Z
+Panodaki kod	Clipboard code
+JSON güzelleştir	Prettify JSON
+XML güzelleştir	Prettify XML
+URL için kodla	URL-encode
+Base64 yap	Encode Base64
+Bağlantıdan izleme eklerini sil	Remove tracking from links
+Sayıları topla	Add up the numbers
+Karakter ve kelime say	Count characters and words
+Görseldeki yazıyı oku (OCR)	Read text in clipboard image (OCR)
+Panoyu temizle	Clear clipboard
+Üret ve kopyala	Generate and copy
+Güçlü parola (20 karakter)	Strong password (20 characters)
+Güçlü parola (uzunluğu seç)...	Strong password (choose length)...
+Bugünün tarihi	Today's date
+Tarih ve saat (ISO)	Date and time (ISO)
+Unix zamanı	Unix time
+Taşı ve düzenle	Move and organise
+Seçilenleri yeni klasöre al...	Move selection to a new folder...
+Her dosyayı kendi klasörüne koy	Put each file in its own folder
+Üst klasöre çıkar	Move up to parent folder
+Taşı ve kopyala	Move and copy
+Şuraya taşı...	Move to...
+Şuraya kopyala...	Copy to...
+Masaüstüne taşı	Move to Desktop
+Masaüstüne kopyala	Copy to Desktop
+Belgelere taşı	Move to Documents
+İndirilenlere taşı	Move to Downloads
+Yedek ve bağlantı	Backup and links
+Çoğalt	Duplicate
+Tarihli yedek al	Make dated backup
+Klasörü yedekle (yalnız değişenler)...	Back up folder (changes only)...
+Klasör yapısını kopyala (dosyasız)	Copy folder structure (no files)
+Masaüstüne kısayol	Shortcut on Desktop
+Sembolik bağ oluştur...	Create symbolic link...
+Sabit bağ (hardlink) oluştur...	Create hard link...
+Klasör bağı (junction) oluştur...	Create folder link (junction)...
+Klasörü toparla	Tidy up folder
+İçindekileri türe göre ayır	Sort contents by type
+İçindekileri uzantıya göre ayır	Sort contents by extension
+İçindekileri aya göre ayır	Sort contents by month
+İçindekileri baş harfe göre ayır	Sort contents by first letter
+İçindekileri boyuta göre ayır	Sort contents by size
+Eşit sayıda klasörlere böl...	Split into equal folders...
+Eski dosyaları ayır...	Separate old files...
+Alt klasörlerdeki dosyaları buraya topla	Bring files in subfolders here
+Boş alt klasörleri sil	Delete empty subfolders
+Yinelenen dosyaları çöpe at...	Recycle duplicate files...
+Son taşıma/adlandırmayı geri al	Undo last move/rename
+Yeniden adlandır	Rename
+Başına ekle...	Add to start...
+Sonuna ekle...	Add to end...
+Sıra numarası ver...	Number in sequence...
+Uzantıyı değiştir...	Change extension...
+Panodaki listeyle adlandır	Rename from clipboard list
+Yazım	Letter case and spacing
+Boşluk → alt çizgi	Space → underscore
+Boşluk → tire	Space → hyphen
+Alt çizgi/tire → boşluk	Underscore/hyphen → space
+Baştan karakter sil...	Remove characters from start...
+Sondan karakter sil...	Remove characters from end...
+Sayıları eşit haneli yap (1 → 01)	Pad numbers equally (1 → 01)
+Web uyumlu ad (slug)	Web-friendly name (slug)
+"Kopya", "(1)" gibi ekleri temizle	Remove endings like "Copy", "(1)"
+Otomatik ad	Automatic name
+Başına değiştirilme tarihi	Add modified date to start
+Fotoğraf çekim tarihine göre	By photo date taken
+Klasör adını başa ekle	Add folder name to start
+Tarih sırasına göre numarala	Number by date
+Çözünürlüğü sona ekle	Add resolution to end
+İçerik özetiyle adlandır	Name by content hash
+Rastgele ad	Random name
+Son adlandırmayı geri al	Undo last rename
+ZIP yap	Make ZIP
+7z yap (en küçük)	Make 7z (smallest)
+TAR.GZ yap	Make TAR.GZ
+Her öğeyi ayrı ZIP yap	Make separate ZIP for each item
+Parolalı 7z...	7z with password...
+Parçalı arşiv (MB)...	Split archive (MB)...
+Tarihli yedek ZIP	Dated backup ZIP
+Güvenlik ve özet	Security and hashes
+SHA-256 kopyala	Copy SHA-256
+MD5 kopyala	Copy MD5
+SHA-1 kopyala	Copy SHA-1
+SHA-512 kopyala	Copy SHA-512
+Tüm özetleri göster	Show all hashes
+Panodaki özetle karşılaştır	Compare with hash in clipboard
+.sha256 dosyası oluştur	Create .sha256 file
+Özet dosyasını doğrula	Verify hash file
+İki dosya aynı mı?	Are the two files identical?
+Şifrele ve sil	Encrypt and delete
+Şifrele (AES-256)...	Encrypt (AES-256)...
+Şifreyi çöz...	Decrypt...
+Kurtarılamaz biçimde sil...	Delete beyond recovery...
+Denetle	Check
+Defender ile tara	Scan with Defender
+İnternet engelini kaldır	Unblock downloaded file
+Dijital imzayı göster	Show digital signature
+Gerçek dosya türünü bul	Find real file type
+İçindeki yazıları göster	Show text inside file
+İnternete çıkışını engelle	Block its internet access
+Koyduğum internet engelini kaldır	Remove my internet block
+VirusTotal'da özeti ara (yalnız özet gider)	Look up hash on VirusTotal (sends only the hash)
+Öznitelik ve izin	Attributes and permissions
+Gizle / göster	Hide / show
+Salt okunur aç / kapat	Read-only on / off
+Klasör içindekiler dahil salt okunuru kaldır	Remove read-only, including folder contents
+Tarih	Date
+Tarihi şimdi yap	Set date to now
+Tarihi elle ayarla...	Set date manually...
+Oluşturulma = değiştirilme	Created = modified
+İzinler	Permissions
+İzinleri göster	Show permissions
+Sahipliği al (yönetici)	Take ownership (administrator)
+İzinleri sıfırla (yönetici)	Reset permissions (administrator)
+Analiz	Analyse
+Toplam boyut	Total size
+Alt klasör boyutları	Subfolder sizes
+En büyük 50 dosya	50 largest files
+Uzantı dağılımı	Breakdown by extension
+Son değişen 50 dosya	50 most recently changed files
+Bir yıldır değişmeyenler	Unchanged for a year
+Aylara göre dağılım	Breakdown by month
+Yinelenen dosyaları bul	Find duplicate files
+Benzer resimleri bul	Find similar images
+Boş dosya ve klasörler	Empty files and folders
+Uzun yollar (240+ karakter)	Long paths (240+ characters)
+Bozuk kısayollar	Broken shortcuts
+Değişikliği izle	Track changes
+Klasörün durumunu kaydet	Save folder state
+Kayıttan beri ne değişti?	What changed since then?
+Karşılaştır ve ara	Compare and search
+İki klasörü karşılaştır	Compare two folders
+Dosyayı kim kullanıyor?	Who is using this file?
+Kod satırı say	Count lines of code
+TODO / FIXME notları	TODO / FIXME notes
+İçinde metin ara...	Search text inside...
+Listeyi dosyaya yaz	Write list to file
+Dosya listesi: CSV	File list: CSV
+Dosya listesi: HTML	File list: HTML
+Klasör ağacı: TXT	Folder tree: TXT
+Durum	Status
+Fark (değişiklikler)	Diff (changes)
+Geçmiş (son 50)	History (last 50)
+Bu dosyanın geçmişi	History of this file
+Satırları kim yazmış? (blame)	Who wrote each line? (blame)
+Daha fazla geçmiş	More history
+Dal grafiği	Branch graph
+Bugünkü commitler	Today's commits
+Katkı yapanlar	Contributors
+Kod parçasını geçmişte ara...	Search history for code...
+Birleştirilmiş dallar	Merged branches
+Depo boyutu	Repository size
+Kaydet ve eşitle	Save and sync
+Çek (pull)	Pull
+Gönder (push)	Push
+Uzaktakileri getir (fetch)	Fetch
+Tümünü kaydet (commit)...	Commit everything...
+Yeni dal...	New branch...
+Dal değiştir...	Switch branch...
+Etiket oluştur...	Create tag...
+Dalları listele	List branches
+Değişiklikleri rafa kaldır (stash)	Stash changes
+Raftan geri al (stash pop)	Restore stash (pop)
+Son commit'i geri al (dosyalar kalır)	Undo last commit (keeps files)
+.gitignore'a ekle	Add to .gitignore
+Uzak depoyu tarayıcıda aç	Open remote in browser
+GitHub Desktop'ta aç	Open in GitHub Desktop
+Değişiklikleri .patch yap	Save changes as .patch
+Kaynağı ZIP yap	Make ZIP of source
+Geliştirici	Developer
+Git deposu başlat	Initialise Git repository
+Panodaki adresten git clone	Git clone from clipboard address
+Yeni Vite projesi	New Vite project
+npm betiklerini listele	List npm scripts
+Python sanal ortamı kur (.venv)	Create Python virtual environment (.venv)
+Rust ve .NET	Rust and .NET
+Klasör	Folder
+Bu portu kim kullanıyor?...	Who is using this port?...
+.env.example yap (değerler silinir)	Create .env.example (values removed)
+Bu klasörü yerelde yayınla (yalnız bu bilgisayar)	Serve this folder locally (this computer only)
+Bu klasörü ağda paylaş (HTTP)	Share this folder on the network (HTTP)
+node_modules klasörlerini çöpe at	Recycle node_modules folders
+Derleme artıklarını çöpe at (bin, obj, dist...)	Recycle build output (bin, obj, dist...)
+Sistem	System
+Görünüm	Appearance
+Gizli dosyaları aç / kapat	Show / hide hidden files
+Uzantıları aç / kapat	Show / hide extensions
+Koyu / açık tema	Dark / light theme
+Masaüstü simgelerini aç / kapat	Show / hide desktop icons
+Araçlar	Tools
+Görev Yöneticisi	Task Manager
+Aygıt Yöneticisi	Device Manager
+Hizmetler	Services
+Disk Yönetimi	Disk Management
+Olay Görüntüleyicisi	Event Viewer
+Kayıt Defteri	Registry Editor
+Sistem Bilgisi	System Information
+Kaynak İzleyicisi	Resource Monitor
+Ortam Değişkenleri	Environment Variables
+Denetim Masası	Control Panel
+Tüm Ayarlar (God Mode)	All Settings (God Mode)
+Hesap Makinesi	Calculator
+Ekran alıntısı	Screen snip
+Görev Zamanlayıcı	Task Scheduler
+Güvenlik Duvarı	Firewall
+Performans İzleyicisi	Performance Monitor
+DirectX Tanılama	DirectX Diagnostics
+Ses Karıştırıcı	Volume Mixer
+Program Kaldır	Uninstall Programs
+Uzak Masaüstü	Remote Desktop
+Ekran Klavyesi	On-Screen Keyboard
+Büyüteç	Magnifier
+Karakter Eşlem	Character Map
+Hosts dosyası (yönetici)	Hosts file (administrator)
+Klasörler	Folders
+Başlangıç	Startup
+Yazı tipleri	Fonts
+Yüklü uygulamalar	Installed apps
+Gönder menüsü	Send To menu
+Son kullanılanlar	Recent items
+İndirilenler	Downloads
+Ayarlar	Settings
+Ekran	Display
+Ağ	Network
+Açık portlar ve bağlantılar	Open ports and connections
+Ping at...	Ping...
+Yolu izle (tracert)...	Trace route (tracert)...
+Uygulamalar	Apps
+Başlangıç uygulamaları	Startup apps
+Depolama	Storage
+Güç	Power
+Kişiselleştirme	Personalisation
+Vurgu rengi	Accent colour
+Bildirimler	Notifications
+Yazıcılar	Printers
+Fare	Mouse
+Klavye ve yazma	Keyboard and typing
+Dil ve bölge	Language and region
+Varsayılan uygulamalar	Default apps
+Pano	Clipboard
+Hakkında	About
+Yerel IP'yi kopyala	Copy local IP
+Dış IP'yi kopyala (ipify.org'a sorar)	Copy public IP (asks ipify.org)
+Ağ özeti	Network summary
+DNS önbelleğini temizle	Flush DNS cache
+Kayıtlı Wi-Fi ağları	Saved Wi-Fi networks
+Bakım	Maintenance
+Geri Dönüşüm Kutusu'nu boşalt...	Empty Recycle Bin...
+Geçici dosyaları temizle (7 günden eski)...	Clean temporary files (older than 7 days)...
+Disk doluluk özeti	Disk usage summary
+Bilgisayar özeti	Computer summary
+Belleği en çok kullananlar	Top memory users
+Yüklü programlar	Installed programs
+Açılışta çalışanlar	Programs that run at startup
+Pil raporu	Battery report
+Güncellemeleri listele (winget)	List updates (winget)
+Bütün programları güncelle...	Update all programs...
+Sistem dosyalarını denetle (SFC)...	Check system files (SFC)...
+Windows'u onar (DISM)...	Repair Windows (DISM)...
+C: diskini denetle...	Check drive C:...
+Explorer'ı yeniden başlat...	Restart Explorer...
+Kilitle	Lock
+Ekranı kapat	Turn off screen
+Uyut	Sleep
+2 saat uyanık tut	Keep awake for 2 hours
+Uyanık tut (dakika)...	Keep awake (minutes)...
+Süreli kapat (dakika)...	Shut down after (minutes)...
+Süreli kapatmayı iptal et	Cancel scheduled shutdown
+Yeniden başlat...	Restart...
+BIOS/UEFI'ye yeniden başlat...	Restart to BIOS/UEFI...
+Gelişmiş başlangıç...	Advanced startup...
+Kapat...	Shut down...
+Bu menüyü düzenle	Edit this menu
+Son kullandıkların	Recently used
+Otomatik (Windows dili)	Automatic (Windows language)

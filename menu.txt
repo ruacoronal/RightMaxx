@@ -1,0 +1,768 @@
+# RightMaxx menu tanimi. Kaydettigin an gecerli olur, yeniden kurulum gerekmez.
+#
+#   Baslik | eylem | kosullar | simge#renk        (alt menu icin eylem yerine >, girinti 2 bosluk)
+#
+# Ayrac    : ---        Baslikli ayrac: === Bolum adi
+#
+# Kosullar : dosya klasor surucu arka secim | tek iki cok | git !git | shift (Shift basiliyken)
+#            .resim .video .ses .pdf .arsiv .metin .program veya dogrudan .psd gibi uzanti
+#            +ffmpeg +7z +gs +code ... (araclar.txt icindeki arac kuruluysa)
+# Kendi komutun:  Baslik | calistir:"C:\yol\program.exe" "{dosya}" | kosul | simge
+#            {dosya} her oge icin ayri calisir, {dosyalar} hepsini tek seferde verir, {klasor} bulunulan klasor
+# Renk     : @renk windows   -> kutular ve simgeler Windows vurgu renginde
+#            @renk kategori  -> her kategori asagidaki #RRGGBB renginde
+# Simge    : Segoe Fluent Icons kodu (onaltilik), istege bagli #RRGGBB
+
+@renk windows
+
+Resim | > | dosya .resim | E8B9#E3008C
+  Dönüştür | > | | E895
+    PNG | resim.cevir:png | |
+    JPG | resim.cevir:jpg | |
+    WebP | resim.cevir:webp | +ffmpeg |
+    JPEG XL | resim.cevir:jxl | +ffmpeg |
+    AVIF | resim.cevir:avif | +ffmpeg |
+    BMP | resim.cevir:bmp | |
+    GIF | resim.cevir:gif | |
+    TIFF | resim.cevir:tiff | |
+    ICO (çok boyutlu simge) | resim.cevir:ico | |
+  Boyutlandır | > | | E740
+    2 kat büyüt | resim.boyut:%200 | |
+    %75 | resim.boyut:%75 | |
+    %50 | resim.boyut:%50 | |
+    %25 | resim.boyut:%25 | |
+    En fazla 3840 px | resim.boyut:3840 | |
+    En fazla 1920 px | resim.boyut:1920 | |
+    En fazla 1280 px | resim.boyut:1280 | |
+    En fazla 800 px | resim.boyut:800 | |
+    Küçük resim (256 px) | resim.boyut:256 | |
+    Özel... | resim.boyut | |
+  Sosyal medya ölçüsü | > | | E8F3
+    Kare gönderi (1080x1080) | resim.doldur:1080x1080 | |
+    Dikey gönderi (1080x1350) | resim.doldur:1080x1350 | |
+    Hikâye / Reels (1080x1920) | resim.doldur:1080x1920 | |
+    YouTube kapağı (1280x720) | resim.doldur:1280x720 | |
+    Paylaşım görseli (1200x630) | resim.doldur:1200x630 | |
+    Kapak fotoğrafı (1500x500) | resim.doldur:1500x500 | |
+    Bulanık zeminle kareye tamamla | resim.bulanik-zemin:1x1 | |
+    Bulanık zeminle 9:16 yap | resim.bulanik-zemin:9x16 | |
+    Bulanık zeminle 16:9 yap | resim.bulanik-zemin:16x9 | |
+  Döndür ve çevir | > | | E7AD
+    Sağa 90° | resim.dondur:90 | |
+    Sola 90° | resim.dondur:270 | |
+    180° | resim.dondur:180 | |
+    Yatay çevir | resim.dondur:yatay | |
+    Dikey çevir | resim.dondur:dikey | |
+  Kırp | > | | E7A8
+    Kare (ortadan) | resim.kirp:1x1 | |
+    16:9 | resim.kirp:16x9 | |
+    9:16 (hikâye) | resim.kirp:9x16 | |
+    4:5 (gönderi) | resim.kirp:4x5 | |
+    Kenar boşluklarını kırp | resim.kenar-kirp | |
+    Kareye tamamla (beyaz zemin) | resim.kareye-tamamla | |
+    3 parçaya böl (yan yana) | resim.izgara-bol:3x1 | |
+    4 parçaya böl (2x2) | resim.izgara-bol:2x2 | |
+    9 parçaya böl (3x3) | resim.izgara-bol:3x3 | |
+  Efekt | > | | E790
+    Otomatik düzelt (renk ve ışık) | resim.efekt:otomatik | |
+    Taranmış belge gibi yap | resim.efekt:belge | |
+    Keskinleştir | resim.efekt:keskin | |
+    Renkleri canlandır | resim.efekt:canli | |
+    Siyah beyaz | resim.efekt:gri | |
+    Sepya | resim.efekt:sepya | |
+    Negatif | resim.efekt:negatif | |
+    Parlaklık artır | resim.efekt:parlak | |
+    Kontrast artır | resim.efekt:kontrast | |
+    Bulanıklaştır | resim.efekt:bulanik | |
+    Sıcak tonlar | resim.efekt:sicak | |
+    Soğuk tonlar | resim.efekt:soguk | |
+    Kenarları karart (vinyet) | resim.efekt:vinyet | |
+    Mozaikle | resim.efekt:mozaik | |
+    Köşeleri yuvarlat | resim.yuvarla | |
+    Çerçeve ekle | resim.cerceve | |
+    Polaroid çerçeve | resim.polaroid | |
+    Gölge ekle | resim.golge | |
+    Beyaz zemini saydam yap | resim.saydam | |
+  Sıkıştır (kalite 80) | resim.sikistir:80 | | E73F
+  Güçlü sıkıştır (kalite 60) | resim.sikistir:60 | | E73F
+  Hedef boyuta indir (KB)... | resim.hedef-boyut | | E73F
+  PNG küçült (256 renk) | resim.az-renk | +ffmpeg | E73F
+  === Birleştir ve üret
+  Filigran yaz... | resim.filigran | | E8D2
+  Logo ekle... | resim.logo | | E8B9
+  Yan yana birleştir | resim.birlestir:yatay | cok | E8A9
+  Alt alta birleştir | resim.birlestir:dikey | cok | E8A9
+  Kolaj (ızgara) yap | resim.birlestir:izgara | cok | E8A9
+  Tek PDF yap | resim.pdf | | EA90
+  Resimlerden GIF animasyonu | resim.gif | cok +ffmpeg | E714
+  Favicon seti üret (16-512 px) | resim.favicon | tek | E774
+  === Oku ve incele
+  İçindeki yazıyı panoya al (OCR) | resim.ocr | | E8D2
+  İçindeki yazıyı .txt yap (OCR) | resim.ocr-txt | | E8D2
+  Baskın renkleri kopyala | resim.renkler | tek | E790
+  Renk paleti resmi yap | resim.palet | tek | E790
+  QR kodu oku | resim.qr-oku | +ffmpeg | E8B3
+  İki resmin farkını göster | resim.fark | iki | E8AB
+  EXIF/konum bilgisini temizle | resim.exif-sil | | E72E
+  Resim bilgileri | resim.bilgi | | E946
+  Masaüstü arka planı yap | resim.duvar | tek | E771
+Video | > | dosya .video +ffmpeg | E714#D13438
+  Dönüştür | > | | E895
+    MP4 (H.264, her yerde açılır) | video.cevir:mp4 | |
+    MP4 (ekran kartıyla, hızlı) | video.nvenc | +nvenc |
+    MP4 (H.265, küçük dosya) | video.cevir:h265 | |
+    WebM | video.cevir:webm | |
+    MKV (yeniden kodlamadan) | video.cevir:mkv | |
+    GIF | video.cevir:gif | |
+    GIF: seçtiğin aralık... | video.gif-kesit | |
+    Hareketli WebP | video.cevir:webp | |
+  Sıkıştır | > | | E73F
+    Hafif | video.sikistir:26 | |
+    Orta | video.sikistir:30 | |
+    Güçlü | video.sikistir:35 | |
+    16 MB altı (WhatsApp) | video.hedef:16 | |
+    25 MB altı (e-posta) | video.hedef:25 | |
+    Hedef boyut (MB)... | video.hedef | |
+  Çözünürlük | > | | E740
+    1080p | video.boyut:1080 | |
+    720p | video.boyut:720 | |
+    480p | video.boyut:480 | |
+    Dikey 9:16 (ortadan kırp) | video.dikey | |
+    Dikey 9:16 (bulanık zemin) | video.bulanik-dikey | |
+    Siyah kenarları kırp | video.siyah-kirp | |
+    30 fps yap | video.fps:30 | |
+    60 fps'e akıcılaştır (yavaş) | video.fps:60 | |
+  Hız | > | | EC4A
+    0.5x | video.hiz:0.5 | |
+    1.5x | video.hiz:1.5 | |
+    2x | video.hiz:2 | |
+    4x | video.hiz:4 | |
+  Döndür | > | | E7AD
+    Sağa 90° | video.dondur:90 | |
+    Sola 90° | video.dondur:270 | |
+    180° | video.dondur:180 | |
+  Görüntüyü iyileştir | > | | E790
+    Titreşimi gider | video.sabitle | |
+    Gürültüyü azalt | video.gurultu | |
+    Aydınlat | video.aydinlat | |
+    Renkleri canlandır | video.canli | |
+    Keskinleştir | video.keskin | |
+    Siyah beyaz | video.gri | |
+  === Kes ve birleştir
+  Kes (başlangıç - bitiş)... | video.kes | | E8C6
+  Birleştir | video.birlestir | cok | E8A9
+  Eşit parçalara böl... | video.bol | tek | E8C6
+  Saniyeye göre böl | > | | E8C6
+    30 saniyelik parçalar | video.bol-sn:30 | |
+    60 saniyelik parçalar | video.bol-sn:60 | |
+    Özel... | video.bol-sn | |
+  Tersten oynat | video.ters | | E7A7
+  Bumerang yap | video.bumerang | | E7AD
+  Döngüye al... | video.dongu | | E8EE
+  Yazı ekle... | video.yazi | | E8D2
+  Logo ekle... | video.logo | | E8B9
+  === Ses
+  Sesi çıkar: MP3 | video.ses:mp3 | | E8D6
+  Sesi çıkar: WAV | video.ses:wav | | E8D6
+  Sessiz yap | video.sessiz | | E74F
+  Ses düzeyini eşitle | video.ses-esitle | | E767
+  Sesi değiştir... | video.ses-ekle | | E8D6
+  === Kare ve altyazı
+  Kapak karesi al (JPG) | video.kare | | E722
+  Son kareyi al (JPG) | video.son-kare | | E722
+  Her sahneden kare al | video.sahneler | | E722
+  Her saniyeden kare al | video.kareler | | E722
+  Önizleme tablosu (4x4) | video.tablo | | E8A9
+  Altyazıyı göm (aynı adlı .srt) | video.altyazi | | ED1E
+  Altyazıyı iz olarak ekle (.srt) | video.altyazi-iz | | ED1E
+  Altyazıyı .srt olarak çıkar | video.altyazi-cikar | | ED1E
+  Etiket ve konum bilgisini sil | medya.temizle | | E72E
+  Video bilgileri | medya.bilgi | | E946
+Ses | > | dosya .ses +ffmpeg | E8D6#D83B01
+  MP3 (320 kbps) | ses.cevir:mp3 | | E895
+  MP3 (128 kbps, küçük) | ses.cevir:mp3k | | E895
+  WAV | ses.cevir:wav | | E895
+  FLAC | ses.cevir:flac | | E895
+  M4A (AAC) | ses.cevir:m4a | | E895
+  OGG | ses.cevir:ogg | | E895
+  Opus | ses.cevir:opus | | E895
+  Zil sesi yap (30 sn, .m4r) | ses.zil | | EA8F
+  === Düzenle
+  Kes (başlangıç - bitiş)... | ses.kes | | E8C6
+  Birleştir | ses.birlestir | cok | E8A9
+  Eşit parçalara böl... | ses.bol | | E8C6
+  Sessizliklerden böl | ses.bol-sessiz | | E8C6
+  Temizle ve güçlendir | > | | E9E9
+    Gürültüyü azalt | ses.gurultu | |
+    Konuşmayı netleştir | ses.konusma | |
+    Bası güçlendir | ses.bas | |
+    Tizi güçlendir | ses.tiz | |
+    Vokali kıs (karaoke) | ses.karaoke | |
+  Hız ve perde | > | | EC4A
+    0.75x | ses.hiz:0.75 | |
+    1.25x | ses.hiz:1.25 | |
+    1.5x | ses.hiz:1.5 | |
+    2x | ses.hiz:2 | |
+    Perdeyi 2 yarım ton yükselt | ses.perde:2 | |
+    Perdeyi 2 yarım ton indir | ses.perde:-2 | |
+    Tersten çal | ses.ters | |
+  Ses düzeyini eşitle | ses.esitle | | E767
+  Sesi yükselt (+6 dB) | ses.yukselt | | E995
+  Baştaki/sondaki sessizliği at | ses.sessizlik | | E74F
+  Tek kanala (mono) indir | ses.mono | | E8D6
+  Yumuşak giriş/çıkış ekle | ses.gecis | | E8D6
+  === Etiket ve görsel
+  Etiketleri yaz (başlık, sanatçı)... | ses.etiket | | E8EC
+  Etikete göre adlandır | ses.etiket-ad | | E8AC
+  Kapak resmini çıkar | ses.kapak | | E8B9
+  Etiketleri sil | medya.temizle | | E72E
+  Ses dalgası resmi | ses.dalga | | E9D9
+  Spektrum resmi | ses.spektrum | | E9D9
+  Dalgalı video yap | ses.video | | E714
+  Ses bilgileri | medya.bilgi | | E946
+PDF | > | dosya .pdf +gs | EA90#C4314B
+  Birleştir | pdf.birlestir | cok | E8A9
+  Sayfalara ayır | pdf.ayir | | E8C6
+  Sayfa aralığı çıkar... | pdf.aralik | tek | E8C6
+  Sayfa sil... | pdf.sil | tek | E74D
+  Her N sayfada bir böl... | pdf.bol | | E8C6
+  Sayfa düzeni | > | | E7C3
+    Sağa döndür | pdf.dondur:90 | |
+    Sola döndür | pdf.dondur:270 | |
+    Baş aşağı çevir | pdf.dondur:180 | |
+    Sırayı ters çevir | pdf.ters | |
+    Yalnız tek sayfalar | pdf.sayfalar:odd | |
+    Yalnız çift sayfalar | pdf.sayfalar:even | |
+    Hepsini A4 yap | pdf.a4 | |
+    Yaprağa 2 sayfa | pdf.ikili:2x1 | |
+    Yaprağa 4 sayfa | pdf.ikili:2x2 | |
+  Sayfa numarası ekle | pdf.numara | | E8FD
+  Filigran yaz... | pdf.filigran | | E8D2
+  === Küçült
+  Sıkıştır (dengeli) | pdf.sikistir:ebook | | E73F
+  Sıkıştır (en küçük) | pdf.sikistir:screen | | E73F
+  Gri tonlamaya çevir | pdf.gri | | E790
+  === Dönüştür
+  PNG sayfalar | pdf.resim:png | | E8B9
+  JPG sayfalar | pdf.resim:jpg | | E8B9
+  Metne çevir (.txt) | pdf.metin | | E8A5
+  Tek uzun resim yap | pdf.uzun-resim | | E8B9
+  Taranmış PDF'yi oku (OCR) | pdf.ocr | | E8D2
+  === Parola
+  Parola koy... | pdf.parola | | E72E
+  Parolayı kaldır (parolayı bilerek)... | pdf.parola-kaldir | | E785
+  PDF bilgileri | pdf.bilgi | | E946
+Office | > | dosya .docx .doc .docm .rtf .odt .xlsx .xls .xlsm .ods .pptx .ppt .odp | E8A5#2B579A
+  PDF yap | ofis.pdf | +word | EA90
+  Metnini çıkar (.txt) | ofis.metin | .docx .docm .xlsx .xlsm .pptx | E8A5
+  İçindeki resimleri çıkar | ofis.resimler | .docx .docm .xlsx .xlsm .pptx | E8B9
+  Belgeleri birleştir | ofis.birlestir | cok +word .docx .doc .rtf .odt | E8A9
+  === Dönüştür
+  Yeni biçime çevir (.docx, .xlsx, .pptx) | ofis.yeni-bicim | +word .doc .rtf .odt .xls .ods .ppt .odp | E895
+  HTML sayfası yap | ofis.html | +word .docx .doc .rtf .odt | E774
+  Sayfaları CSV yap | ofis.csv | +excel .xlsx .xls .xlsm .ods | E8FD
+  Slaytları PNG yap | ofis.slayt | +powerpoint .pptx .ppt .odp | E8B9
+  === Bilgi
+  Belge bilgileri | ofis.bilgi | .docx .docm .xlsx .xlsm .pptx | E946
+  Yazan ve kurum bilgisini sil | ofis.temizle | .docx .docm .xlsx .xlsm .pptx | E72E
+Metin | > | dosya .metin | E8A5#038387
+  Kodlama ve satır sonu | > | | E8C1
+    UTF-8 yap | metin.kod:utf8 | |
+    UTF-8 (BOM) yap | metin.kod:utf8bom | |
+    Windows-1254 yap | metin.kod:1254 | |
+    Satır sonu: Windows (CRLF) | metin.satir:crlf | |
+    Satır sonu: Unix (LF) | metin.satir:lf | |
+    Sekme → 4 boşluk | metin.sekme | |
+  Satır işlemleri | > | | E8FD
+    A-Z sırala | metin.sirala | |
+    Z-A sırala | metin.sirala-ters | |
+    Yinelenen satırları sil | metin.tekil | |
+    Boş satırları sil | metin.bos-sil | |
+    Satır sonu boşluklarını sil | metin.kirp | |
+    Satırları ters çevir | metin.ters | |
+    Satır numarası ekle | metin.numara | |
+    Karıştır | metin.karistir | |
+    Her satırın başına ekle... | metin.basa | |
+    Her satırın sonuna ekle... | metin.sona | |
+  Harf ve karakter | > | | E8D2
+    BÜYÜK HARF | metin.buyuk | |
+    küçük harf | metin.kucuk | |
+    Her Kelime Büyük | metin.baslik | |
+    Türkçe karakterleri sadeleştir | metin.ascii | |
+    Fazla boşlukları sil | metin.tek-bosluk | |
+    Satırları URL için kodla | metin.url-kodla | |
+    URL kodunu çöz | metin.url-coz | |
+    HTML için kaçışla | metin.html-kac | |
+    HTML kaçışlarını çöz | metin.html-coz | |
+  İçinden çıkar | > | | E71C
+    E-posta adresleri | metin.cikar:eposta | |
+    Web adresleri | metin.cikar:url | |
+    Telefon numaraları | metin.cikar:telefon | |
+    IP adresleri | metin.cikar:ip | |
+    Hata satırları | metin.hatalar | |
+    En sık geçen kelimeler | metin.sik | |
+  Bul ve değiştir... | metin.degistir | | E8AB
+  Regex ile değiştir... | metin.regex | | E943
+  Metin içinde ara... | metin.ara | | E721
+  İstatistik (satır/kelime/harf) | metin.istatistik | | E9D9
+  === Dosya
+  Tek dosyada birleştir | metin.birlestir | cok | E8A9
+  Satır sayısına göre böl... | metin.bol | tek | E8C6
+  İki dosyanın farkını göster | metin.fark | iki | E8AB
+  === Veri biçimleri
+  JSON: güzelleştir | metin.json-guzel | .json | E943
+  JSON: küçült | metin.json-kucult | .json | E943
+  JSON: doğrula | metin.json-dogrula | .json | E73E
+  JSON → CSV | metin.json-csv | .json | E8FD
+  CSV → JSON | metin.csv-json | .csv .tsv | E943
+  JSON → YAML | metin.json-yaml | .json | E943
+  CSV → Markdown tablosu | metin.csv-md | .csv .tsv | E8FD
+  CSV: Excel'de düzgün açılsın | metin.csv-excel | .csv .tsv | E8FD
+  CSV: sütun özeti | metin.csv-ozet | .csv .tsv | E9D9
+  XML: güzelleştir | metin.xml-guzel | .xml .svg .config .csproj | E943
+  Markdown → HTML | metin.md-html | .md | E774
+  Base64 çöz | metin.base64-coz | tek | E943
+Arşiv | > | dosya .arsiv +7z | F012#986F0B
+  Buraya çıkar | arsiv.cikar-buraya | | E8E5
+  Kendi klasörüne çıkar | arsiv.cikar | | E8E5
+  Şuraya çıkar... | arsiv.cikar-sec | | E8E5
+  Parolalı çıkar... | arsiv.cikar-parola | | E72E
+  Çıkar ve arşivi çöpe at | arsiv.cikar-sil | | E74D
+  ---
+  İçeriğini listele | arsiv.liste | | E8FD
+  Bozuk mu, sına | arsiv.sina | | E73E
+Çalıştır | > | dosya tek .py .js .mjs .ps1 .bat .cmd .sh | E768#107C10
+  Terminalde çalıştır | calistir.betik | | E768
+---
+Burada aç | > | | E8A7#0078D4
+  Terminal | ac.terminal | klasor surucu arka dosya | E756
+  Terminal (yönetici) | ac.terminal-yonetici | | E7EF
+  PowerShell | ac.powershell | | E756
+  Komut İstemi | ac.cmd | | E756
+  Git Bash | ac.gitbash | +gitbash | E756
+  WSL | ac.wsl | +wsl | E756
+  === Düzenleyicide aç
+  VS Code ile aç | ac.code | +code | E943
+  Notepad++ ile aç | ac.npp | dosya +npp | E70F
+  VS Code'da farkını göster | ac.code-fark | dosya iki +code | E8AB
+  Not Defteri ile aç | ac.notepad | dosya | E70F
+  Tarayıcıda aç | ac.tarayici | dosya | E774
+  Onaltılık (hex) görüntüle | ac.hex | dosya tek | E9D9
+  === Konum
+  Yeni pencerede aç | ac.yeni-pencere | klasor surucu arka | E78B
+  Dosyanın konumunu göster | ac.konum | dosya tek | E838
+  Kısayolun hedefine git | ac.hedef | dosya tek .lnk | E71B
+  Everything ile burada ara | ac.everything | +everything klasor surucu arka | E721
+  === Program
+  Yönetici olarak çalıştır | ac.yonetici | dosya tek .program | E7EF
+  Başka kullanıcı olarak çalıştır | ac.baska-kullanici | dosya tek .program | E7EE
+  Argümanla çalıştır... | ac.argumanla | dosya tek .program | E756
+Kopyala | > | | E8C8#8764B8
+  Tam yol | kopya.yol | | E8C8
+  Tam yol (tırnaklı) | kopya.yol-tirnak | |
+  Dosya adı | kopya.ad | secim | E8AC
+  Uzantısız ad | kopya.ad-uzantisiz | secim |
+  Bulunduğu klasörün yolu | kopya.klasor | secim | E8B7
+  === Yol biçimleri
+  Yol: eğik çizgi (C:/...) | kopya.yol-unix | |
+  Yol: WSL (/mnt/c/...) | kopya.yol-wsl | |
+  Yol: kaçışlı (C:\\...) | kopya.yol-kacis | |
+  Yol: file:/// adresi | kopya.yol-url | | E71B
+  Markdown bağlantısı | kopya.markdown | secim | E71B
+  HTML bağlantısı | kopya.html | secim | E71B
+  === İçerik
+  Dosya içeriği (metin) | kopya.icerik | dosya .metin | E8A5
+  Görselin kendisi | kopya.gorsel | dosya tek .resim | E8B9
+  Base64 | kopya.base64 | dosya tek | E943
+  Data URI | kopya.datauri | dosya tek | E943
+  === Liste olarak
+  Ad + boyut + tarih listesi | kopya.liste | secim | E8FD
+  JSON dizisi olarak | kopya.json | secim | E943
+  Klasör ağacı | kopya.agac | klasor arka tek | E8FD
+  Klasördeki adların listesi | kopya.klasor-adlari | arka klasor | E8FD
+Yeni oluştur | > | arka klasor surucu | E710#107C10
+  Bugünün tarihli klasörü | yeni.tarih-klasor | | E8F4
+  Numaralı klasör serisi... | yeni.seri-klasor | | E8F4
+  Listeden klasörler (panodan) | yeni.pano-klasorler | | E8F4
+  Yıl/ay klasörleri (12 ay) | yeni.aylar | | E787
+  İç içe klasör yolu... | yeni.yol | | E8F4
+  === Panodan
+  Panodaki metinden dosya | yeni.pano-metin | | E77F
+  Panodaki görselden PNG | yeni.pano-gorsel | | E8B9
+  Panodaki adresten kısayol | uret.url-kisayol | | E71B
+  Panodaki metinden QR kod | uret.qr | +ffmpeg | E8B3
+  Wi-Fi paylaşım QR kodu... | uret.wifi-qr | +ffmpeg | E701
+  === Dosya
+  Boş dosya... | yeni.bos | | E8A5
+  Metin (.txt) | yeni.dosya:txt | | E8A5
+  Markdown (.md) | yeni.dosya:md | | E8A5
+  HTML sayfası | yeni.dosya:html | | E774
+  JSON | yeni.dosya:json | | E943
+  CSV | yeni.dosya:csv | | E8FD
+  Python betiği | yeni.dosya:py | | E943
+  PowerShell betiği | yeni.dosya:ps1 | | E756
+  Kabuk betiği (.sh) | yeni.dosya:sh | | E756
+  Toplu iş (.bat) | yeni.dosya:bat | | E756
+  .gitignore | yeni.dosya:gitignore | | E943
+  README.md | yeni.dosya:readme | | E8A5
+  Diğer dosyalar | > | | E8A5
+    XML | yeni.dosya:xml | |
+    YAML | yeni.dosya:yml | |
+    CSS | yeni.dosya:css | |
+    JavaScript | yeni.dosya:js | |
+    TypeScript | yeni.dosya:ts | |
+    SQL | yeni.dosya:sql | |
+    SVG | yeni.dosya:svg | |
+    .env | yeni.dosya:env | |
+    .editorconfig | yeni.dosya:editorconfig | |
+    Dockerfile | yeni.dosya:dockerfile | |
+    compose.yml | yeni.dosya:compose | |
+    MIT lisansı | yeni.dosya:lisans | |
+  === Proje iskeleti
+  Proje iskeleti: web | yeni.proje-web | | E8F1
+  Proje iskeleti: Python | yeni.proje-python | | E8F1
+  Proje iskeleti: Node.js | yeni.proje-node | | E8F1
+  Proje iskeleti: tarayıcı eklentisi | yeni.proje-eklenti | | E8F1
+Pano ve üret | > | arka klasor surucu | E77F#0099BC
+  Panodaki metin | > | | E8D2
+    Biçimsiz metne çevir | pano.duz | |
+    BÜYÜK HARF | pano.buyuk | |
+    küçük harf | pano.kucuk | |
+    Her Kelime Büyük | pano.baslik | |
+    Türkçe karakterleri sadeleştir | pano.ascii | |
+    Web uyumlu yap (slug) | pano.slug | |
+    Boşlukları temizle | pano.kirp | |
+    Fazla boşlukları sil | pano.tek-bosluk | |
+    Tek satır yap | pano.tek-satir | |
+    Tırnaklı liste yap ('a', 'b') | pano.tirnak | |
+    Satırları A-Z sırala | pano.sirala | |
+    Yinelenen satırları sil | pano.tekil | |
+  Panodaki kod | > | | E943
+    JSON güzelleştir | pano.json | |
+    XML güzelleştir | pano.xml-guzel | |
+    URL için kodla | pano.url-kodla | |
+    URL kodunu çöz | pano.url-coz | |
+    Base64 yap | pano.base64 | |
+    Base64 çöz | pano.base64-coz | |
+    HTML için kaçışla | pano.html-kac | |
+    HTML kaçışlarını çöz | pano.html-coz | |
+  Bağlantıdan izleme eklerini sil | pano.url-temiz | | E71B
+  Sayıları topla | pano.toplam | | E8EF
+  Karakter ve kelime say | pano.say | | E9D9
+  Görseldeki yazıyı oku (OCR) | pano.ocr | | E8D2
+  Panoyu temizle | pano.temizle | | E74D
+  === Üret ve kopyala
+  Güçlü parola (20 karakter) | uret.parola:20 | | E72E
+  Güçlü parola (uzunluğu seç)... | uret.parola | | E72E
+  UUID | uret.uuid | | E943
+  Bugünün tarihi | uret.zaman:uzun | | E787
+  Tarih ve saat (ISO) | uret.zaman:iso | | E823
+  Unix zamanı | uret.zaman:unix | | E823
+  Lorem ipsum... | uret.lorem | | E8A5
+---
+Taşı ve düzenle | > | | E8DE#CA5010
+  Seçilenleri yeni klasöre al... | duzen.yeni-klasore | secim | E8F4
+  Her dosyayı kendi klasörüne koy | duzen.kendi-klasorune | dosya | E8F4
+  Üst klasöre çıkar | duzen.uste | secim | E74A
+  === Taşı ve kopyala
+  Şuraya taşı... | duzen.tasi | secim | E8DE
+  Şuraya kopyala... | duzen.kopyala | secim | E8C8
+  Masaüstüne taşı | duzen.tasi:masaustu | secim | E8DE
+  Masaüstüne kopyala | duzen.kopyala:masaustu | secim | E8C8
+  Belgelere taşı | duzen.tasi:belgeler | secim | E8DE
+  İndirilenlere taşı | duzen.tasi:indirilenler | secim | E8DE
+  === Yedek ve bağlantı
+  Çoğalt | duzen.cogalt | secim | E8C8
+  Tarihli yedek al | duzen.yedek | secim | E81C
+  Klasörü yedekle (yalnız değişenler)... | duzen.esitle | klasor arka tek | E895
+  Klasör yapısını kopyala (dosyasız) | duzen.yapi-kopyala | klasor arka tek | E8B7
+  Masaüstüne kısayol | duzen.kisayol | secim | E71B
+  Sembolik bağ oluştur... | duzen.symlink | secim tek | E71B
+  Sabit bağ (hardlink) oluştur... | duzen.hardlink | dosya tek | E71B
+  Klasör bağı (junction) oluştur... | duzen.junction | klasor tek | E71B
+  === Klasörü toparla
+  İçindekileri türe göre ayır | duzen.ture-gore | klasor arka tek | E8FD
+  İçindekileri uzantıya göre ayır | duzen.uzantiya-gore | klasor arka tek | E8FD
+  İçindekileri aya göre ayır | duzen.aya-gore | klasor arka tek | E787
+  İçindekileri baş harfe göre ayır | duzen.harfe-gore | klasor arka tek | E8D2
+  İçindekileri boyuta göre ayır | duzen.boyuta-gore | klasor arka tek | E9D9
+  Eşit sayıda klasörlere böl... | duzen.nli | klasor arka tek | E8F4
+  Eski dosyaları ayır... | duzen.eskiler | klasor arka tek | E81C
+  Alt klasörlerdeki dosyaları buraya topla | duzen.duzlestir | klasor arka tek | E74A
+  Boş alt klasörleri sil | duzen.bos-klasor-sil | klasor arka tek | E74D
+  Yinelenen dosyaları çöpe at... | duzen.yinelenen-sil | klasor arka tek | E74D
+  ---
+  Son taşıma/adlandırmayı geri al | duzen.geri-al | | E7A7
+Yeniden adlandır | > | secim | E8AC#C239B3
+  Bul ve değiştir... | ad.degistir | | E8AC
+  Regex ile değiştir... | ad.regex | | E943
+  Başına ekle... | ad.basa | | E710
+  Sonuna ekle... | ad.sona | | E710
+  Sıra numarası ver... | ad.sirala | | E8FD
+  Uzantıyı değiştir... | ad.uzanti | dosya | E8AC
+  Panodaki listeyle adlandır | ad.pano | | E77F
+  === Yazım
+  küçük harf | ad.kucuk | |
+  BÜYÜK HARF | ad.buyuk | |
+  Her Kelime Büyük | ad.baslik | |
+  Boşluk → alt çizgi | ad.altcizgi | |
+  Boşluk → tire | ad.tire | |
+  Alt çizgi/tire → boşluk | ad.bosluk | |
+  Baştan karakter sil... | ad.ilk-sil | |
+  Sondan karakter sil... | ad.son-sil | |
+  Sayıları eşit haneli yap (1 → 01) | ad.sifir | |
+  Türkçe karakterleri sadeleştir | ad.ascii | |
+  Web uyumlu ad (slug) | ad.slug | | E774
+  "Kopya", "(1)" gibi ekleri temizle | ad.temizle | | E74D
+  === Otomatik ad
+  Başına değiştirilme tarihi | ad.tarih | | E787
+  Fotoğraf çekim tarihine göre | ad.exif | dosya .resim | E787
+  Klasör adını başa ekle | ad.klasor-adi | | E8B7
+  Tarih sırasına göre numarala | ad.tarih-sira | cok | E8FD
+  Çözünürlüğü sona ekle | ad.cozunurluk | dosya .resim | E740
+  İçerik özetiyle adlandır | ad.ozet | dosya | E928
+  Rastgele ad | ad.rastgele | | E8B1
+  ---
+  Son adlandırmayı geri al | duzen.geri-al | | E7A7
+Sıkıştır | > | secim +7z | F012#986F0B
+  ZIP yap | sikistir:zip | | F012
+  7z yap (en küçük) | sikistir:7z | | F012
+  TAR.GZ yap | sikistir:targz | | F012
+  Her öğeyi ayrı ZIP yap | sikistir.ayri | cok | F012
+  Parolalı 7z... | sikistir.parola | | E72E
+  Parçalı arşiv (MB)... | sikistir.parcali | | E8C6
+  Tarihli yedek ZIP | sikistir.tarihli | | E81C
+---
+Güvenlik ve özet | > | secim | E72E#498205
+  SHA-256 kopyala | guvenlik.ozet:SHA256 | dosya | E928
+  MD5 kopyala | guvenlik.ozet:MD5 | dosya | E928
+  SHA-1 kopyala | guvenlik.ozet:SHA1 | dosya | E928
+  SHA-512 kopyala | guvenlik.ozet:SHA512 | dosya | E928
+  Tüm özetleri göster | guvenlik.ozetler | dosya | E928
+  Panodaki özetle karşılaştır | guvenlik.dogrula | dosya tek | E73E
+  .sha256 dosyası oluştur | guvenlik.ozet-dosya | dosya | E8A5
+  Özet dosyasını doğrula | guvenlik.sha-dogrula | dosya .sha256 .sha512 .sha1 .md5 | E73E
+  İki dosya aynı mı? | guvenlik.karsilastir | dosya iki | E8AB
+  === Şifrele ve sil
+  Şifrele (AES-256)... | guvenlik.sifrele | dosya | E72E
+  Şifreyi çöz... | guvenlik.coz | dosya .sifreli | E785
+  Kurtarılamaz biçimde sil... | guvenlik.guvenli-sil | dosya | E74D
+  === Denetle
+  Defender ile tara | guvenlik.tara | | E83D
+  İnternet engelini kaldır | guvenlik.engel-kaldir | dosya | E785
+  Dijital imzayı göster | guvenlik.imza | dosya tek | E8D7
+  Gerçek dosya türünü bul | guvenlik.tur | dosya | E946
+  İçindeki yazıları göster | guvenlik.yazilar | dosya tek | E8D2
+  İnternete çıkışını engelle | guvenlik.duvar-engelle | dosya tek .exe | E774
+  Koyduğum internet engelini kaldır | guvenlik.duvar-ac | dosya tek .exe | E785
+  VirusTotal'da özeti ara (yalnız özet gider) | guvenlik.virustotal | dosya tek | E774
+Öznitelik ve izin | > | secim | E8D7#69797E
+  Gizle / göster | oznitelik.gizli | | ED1A
+  Salt okunur aç / kapat | oznitelik.salt | | E72E
+  Klasör içindekiler dahil salt okunuru kaldır | oznitelik.salt-kaldir | klasor | E785
+  === Tarih
+  Tarihi şimdi yap | oznitelik.simdi | | E823
+  Tarihi elle ayarla... | oznitelik.tarih | | E787
+  Oluşturulma = değiştirilme | oznitelik.esitle | | E823
+  === İzinler
+  İzinleri göster | oznitelik.izin | tek | E946
+  Sahipliği al (yönetici) | oznitelik.sahiplik | | E7EF
+  İzinleri sıfırla (yönetici) | oznitelik.izin-sifirla | | E7EF
+Analiz | > | | E9D9#0E8A9E
+  Toplam boyut | analiz.boyut | | E9D9
+  Alt klasör boyutları | analiz.klasorler | klasor surucu arka tek | E9D9
+  En büyük 50 dosya | analiz.buyukler | klasor surucu arka tek | E9D9
+  Uzantı dağılımı | analiz.uzantilar | klasor surucu arka tek | E9D9
+  Son değişen 50 dosya | analiz.son | klasor surucu arka tek | E823
+  Bir yıldır değişmeyenler | analiz.eskiler | klasor surucu arka tek | E81C
+  Aylara göre dağılım | analiz.aylar | klasor surucu arka tek | E787
+  Yinelenen dosyaları bul | analiz.yinelenen | klasor arka tek | E8C8
+  Benzer resimleri bul | analiz.benzer-resim | klasor arka tek | E8B9
+  Boş dosya ve klasörler | analiz.bos | klasor arka tek | E8B7
+  Uzun yollar (240+ karakter) | analiz.uzun-yol | klasor arka tek | E8FD
+  Bozuk kısayollar | analiz.kisayollar | klasor surucu arka tek | E71B
+  === Değişikliği izle
+  Klasörün durumunu kaydet | analiz.anlik-al | klasor arka tek | E722
+  Kayıttan beri ne değişti? | analiz.anlik-fark | klasor arka tek | E8AB
+  === Karşılaştır ve ara
+  İki klasörü karşılaştır | analiz.klasor-fark | klasor iki | E8AB
+  Dosyayı kim kullanıyor? | analiz.kilit | dosya | E72E
+  Kod satırı say | analiz.kod | klasor arka tek | E943
+  TODO / FIXME notları | analiz.todo | klasor arka tek | E8FD
+  İçinde metin ara... | analiz.ara | klasor arka tek | E721
+  === Listeyi dosyaya yaz
+  Dosya listesi: CSV | analiz.liste:csv | klasor arka tek | E8FD
+  Dosya listesi: HTML | analiz.liste:html | klasor arka tek | E774
+  Klasör ağacı: TXT | analiz.liste:agac | klasor arka tek | E8FD
+---
+Git | > | git +git klasor surucu arka dosya | E8D4#F05033
+  Durum | git.durum | | E946
+  Fark (değişiklikler) | git.fark | | E8AB
+  Geçmiş (son 50) | git.gecmis | | E81C
+  Bu dosyanın geçmişi | git.dosya-gecmis | dosya tek | E81C
+  Satırları kim yazmış? (blame) | git.blame | dosya tek | E77B
+  Daha fazla geçmiş | > | | E81C
+    Dal grafiği | git.grafik | |
+    Bugünkü commitler | git.bugun | |
+    Katkı yapanlar | git.katki | |
+    Kod parçasını geçmişte ara... | git.ara | |
+    Birleştirilmiş dallar | git.birlesmis | |
+    Depo boyutu | git.boyut | |
+  === Kaydet ve eşitle
+  Çek (pull) | git.cek | | E896
+  Gönder (push) | git.gonder | | E898
+  Uzaktakileri getir (fetch) | git.getir | | E896
+  Tümünü kaydet (commit)... | git.kaydet | | E74E
+  Yeni dal... | git.dal | | E8D4
+  Dal değiştir... | git.dal-degistir | | E8D4
+  Etiket oluştur... | git.etiket | | E8EC
+  Dalları listele | git.dallar | | E8FD
+  Değişiklikleri rafa kaldır (stash) | git.stash | | E7B8
+  Raftan geri al (stash pop) | git.stash-pop | | E7A7
+  Son commit'i geri al (dosyalar kalır) | git.geri | | E7A7
+  .gitignore'a ekle | git.yoksay | secim | ED1A
+  Uzak depoyu tarayıcıda aç | git.uzak | | E774
+  GitHub Desktop'ta aç | git.desktop | +githubdesktop | E8A7
+  Değişiklikleri .patch yap | git.yama | | E8A5
+  Kaynağı ZIP yap | git.zip | | F012
+Geliştirici | > | klasor arka tek | E943#8661C5
+  Git deposu başlat | git.baslat | !git +git | E8D4
+  Panodaki adresten git clone | git.klonla | +git | E896
+  === npm
+  npm install | gelistir:npm install | +node | E896
+  npm start | gelistir:npm start | +node | E768
+  npm run dev | gelistir:npm run dev | +node | E768
+  npm run build | gelistir:npm run build | +node | E90F
+  npm test | gelistir:npm test | +node | E73E
+  npm outdated | gelistir:npm outdated | +node | E895
+  npm audit | gelistir:npm audit | +node | E83D
+  Yeni Vite projesi | gelistir:npm create vite@latest | +node | E710
+  npm betiklerini listele | gelistir.betikler | +node | E8FD
+  === Python
+  Python sanal ortamı kur (.venv) | gelistir:python -m venv .venv | +python | E943
+  pip install -r requirements.txt | gelistir:python -m pip install -r requirements.txt | +python | E896
+  pip freeze > requirements.txt | gelistir:python -m pip freeze > requirements.txt | +python | E74E
+  pytest | gelistir:python -m pytest | +python | E73E
+  === Rust ve .NET
+  cargo run | gelistir:cargo run | +cargo | E768
+  cargo build --release | gelistir:cargo build --release | +cargo | E90F
+  cargo test | gelistir:cargo test | +cargo | E73E
+  dotnet run | gelistir:dotnet run | +dotnet | E768
+  dotnet build | gelistir:dotnet build | +dotnet | E90F
+  dotnet test | gelistir:dotnet test | +dotnet | E73E
+  === Docker
+  docker compose up | gelistir:docker compose up | +docker | E7B8
+  docker compose down | gelistir:docker compose down | +docker | E7B8
+  docker compose logs | gelistir:docker compose logs -f --tail 100 | +docker | E8FD
+  docker ps | gelistir:docker ps -a | +docker | E8FD
+  === Klasör
+  Bu portu kim kullanıyor?... | gelistir.port | | E774
+  .env.example yap (değerler silinir) | gelistir.env-ornek | | E8A5
+  Bu klasörü yerelde yayınla (yalnız bu bilgisayar) | gelistir.sunucu:yerel | +python | E774
+  Bu klasörü ağda paylaş (HTTP) | gelistir.sunucu:ag | +python | E968
+  node_modules klasörlerini çöpe at | gelistir.node-modules | | E74D
+  Derleme artıklarını çöpe at (bin, obj, dist...) | gelistir.artik | | E74D
+Sistem | > | arka | E770#7A7574
+  Görünüm | > | | E7B3
+    Gizli dosyaları aç / kapat | sistem.gizli | | E7B3
+    Uzantıları aç / kapat | sistem.uzanti | | E8AC
+    Koyu / açık tema | sistem.tema | | E793
+    Masaüstü simgelerini aç / kapat | sistem.simgeler | | E8A9
+  Araçlar | > | | E90F
+    Görev Yöneticisi | sistem.ac:taskmgr.exe | | E9D9
+    Aygıt Yöneticisi | sistem.ac:devmgmt.msc | | E772
+    Hizmetler | sistem.ac:services.msc | | E713
+    Disk Yönetimi | sistem.ac:diskmgmt.msc | | EDA2
+    Olay Görüntüleyicisi | sistem.ac:eventvwr.msc | | E81C
+    Kayıt Defteri | sistem.ac:regedit.exe | | E74C
+    Sistem Bilgisi | sistem.ac:msinfo32.exe | | E946
+    Kaynak İzleyicisi | sistem.ac:resmon.exe | | E9D9
+    Ortam Değişkenleri | sistem.ortam | | E713
+    Denetim Masası | sistem.ac:control.exe | | E713
+    Tüm Ayarlar (God Mode) | sistem.tanri | | E713
+    Hesap Makinesi | sistem.ac:calc.exe | | E8EF
+    Ekran alıntısı | sistem.ac:ms-screenclip: | | E722
+    Görev Zamanlayıcı | sistem.ac:taskschd.msc | | E823
+    Güvenlik Duvarı | sistem.ac:wf.msc | | E83D
+    Performans İzleyicisi | sistem.ac:perfmon.exe | | E9D9
+    DirectX Tanılama | sistem.ac:dxdiag.exe | | E7F4
+    Ses Karıştırıcı | sistem.ac:sndvol.exe | | E767
+    Program Kaldır | sistem.ac:appwiz.cpl | | E74D
+    Uzak Masaüstü | sistem.ac:mstsc.exe | | E7F4
+    Ekran Klavyesi | sistem.ac:osk.exe | | E765
+    Büyüteç | sistem.ac:magnify.exe | | E71E
+    Karakter Eşlem | sistem.ac:charmap.exe | | E8D2
+    Hosts dosyası (yönetici) | sistem.hosts | | E70F
+  Klasörler | > | | E8B7
+    Başlangıç | sistem.klasor:startup | | E768
+    AppData (Roaming) | sistem.klasor:appdata | | E8B7
+    AppData (Local) | sistem.klasor:local appdata | | E8B7
+    Program Files | sistem.klasor:programfiles | | E8B7
+    Yazı tipleri | sistem.klasor:fonts | | E8D2
+    Yüklü uygulamalar | sistem.klasor:appsfolder | | E71D
+    Gönder menüsü | sistem.klasor:sendto | | E724
+    Son kullanılanlar | sistem.klasor:recent | | E81C
+    İndirilenler | sistem.klasor:downloads | | E896
+  Ayarlar | > | | E713
+    Ekran | sistem.ac:ms-settings:display | | E7F4
+    Ses | sistem.ac:ms-settings:sound | | E767
+    Ağ | sistem.ac:ms-settings:network | | E774
+      Açık portlar ve bağlantılar | sistem.baglantilar | | E8FD
+      Ping at... | sistem.ping | | E9D9
+      Yolu izle (tracert)... | sistem.ping:iz | | E9D9
+    Bluetooth | sistem.ac:ms-settings:bluetooth | | E702
+    Uygulamalar | sistem.ac:ms-settings:appsfeatures | | E71D
+    Başlangıç uygulamaları | sistem.ac:ms-settings:startupapps | | E768
+    Depolama | sistem.ac:ms-settings:storagesense | | EDA2
+    Güç | sistem.ac:ms-settings:powersleep | | E7E8
+    Windows Update | sistem.ac:ms-settings:windowsupdate | | E895
+    Kişiselleştirme | sistem.ac:ms-settings:personalization | | E771
+    Vurgu rengi | sistem.ac:ms-settings:colors | | E790
+    Bildirimler | sistem.ac:ms-settings:notifications | | EA8F
+    Yazıcılar | sistem.ac:ms-settings:printers | | E749
+    Fare | sistem.ac:ms-settings:mousetouchpad | | E962
+    Klavye ve yazma | sistem.ac:ms-settings:typing | | E765
+    Dil ve bölge | sistem.ac:ms-settings:regionlanguage | | E774
+    Varsayılan uygulamalar | sistem.ac:ms-settings:defaultapps | | E71D
+    Pano | sistem.ac:ms-settings:clipboard | | E77F
+    VPN | sistem.ac:ms-settings:network-vpn | | E72E
+    Hakkında | sistem.ac:ms-settings:about | | E946
+  Ağ | > | | E774
+    Yerel IP'yi kopyala | sistem.ip | | E8C8
+    Dış IP'yi kopyala (ipify.org'a sorar) | sistem.dis-ip | | E774
+    Ağ özeti | sistem.ag | | E946
+    DNS önbelleğini temizle | sistem.dns | | E74D
+    Kayıtlı Wi-Fi ağları | sistem.wifi | | E701
+  Bakım | > | | E74D
+    Geri Dönüşüm Kutusu'nu boşalt... | sistem.cop | | E74D
+    Geçici dosyaları temizle (7 günden eski)... | sistem.temp | | E74D
+    Disk doluluk özeti | sistem.disk | | EDA2
+    Bilgisayar özeti | sistem.ozet | | E946
+    Belleği en çok kullananlar | sistem.islemler | | E9D9
+    Yüklü programlar | sistem.programlar | | E71D
+    Açılışta çalışanlar | sistem.baslangic | | E768
+    Pil raporu | sistem.pil | | E83F
+    Güncellemeleri listele (winget) | sistem.konsol:winget upgrade | +winget | E895
+    Bütün programları güncelle... | sistem.winget | +winget | E896
+    Sistem dosyalarını denetle (SFC)... | sistem.konsol-yonetici:sfc /scannow | | E90F
+    Windows'u onar (DISM)... | sistem.konsol-yonetici:DISM /Online /Cleanup-Image /RestoreHealth | | E90F
+    C: diskini denetle... | sistem.konsol-yonetici:chkdsk C: /scan | | EDA2
+    Explorer'ı yeniden başlat... | sistem.explorer | | E72C
+  Güç | > | | E7E8
+    Kilitle | sistem.guc:kilit | | E72E
+    Ekranı kapat | sistem.guc:ekran | | E7F4
+    Uyut | sistem.guc:uyku | | E708
+    2 saat uyanık tut | sistem.uyanik:120 | | E706
+    Uyanık tut (dakika)... | sistem.uyanik | | E706
+    Süreli kapat (dakika)... | sistem.guc:sureli | | E823
+    Süreli kapatmayı iptal et | sistem.guc:iptal | | E711
+    Yeniden başlat... | sistem.guc:yeniden | | E777
+    BIOS/UEFI'ye yeniden başlat... | sistem.guc:bios | | E950
+    Gelişmiş başlangıç... | sistem.guc:gelismis | | E777
+    Kapat... | sistem.guc:kapat | | E7E8
+---
+Dil / Language | > | | F2B7
+  Otomatik (Windows dili) | sistem.dil:otomatik | |
+  Türkçe | sistem.dil:tr | |
+  English | sistem.dil:en | |
+Bu menüyü düzenle | sistem.menu | | E70F#69797E

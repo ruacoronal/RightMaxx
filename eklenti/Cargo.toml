@@ -1,0 +1,13 @@
+[package]
+name = "rightmaxx"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "s"
+strip = true
+# panic = "unwind" kalmali: catch_unwind Explorer'i cokmekten korur.
+panic = "unwind"

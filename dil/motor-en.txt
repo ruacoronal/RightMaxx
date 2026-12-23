@@ -1,0 +1,871 @@
+İptal edildi	Cancelled
+İptal	Cancel
+Tamam	OK
+Geçerli bir sayı girilmedi (	Enter a valid number (
+Parola:	Password:
+Parola boş olamaz.	The password can't be empty.
+Parola (tekrar). Unutursan dosya kurtarılamaz:	Password (again). If you forget it, the file can't be recovered:
+Parolalar aynı değil.	The passwords don't match.
+|Tüm dosyalar|*.*	|All files|*.*
+Kapat	Close
+Kopyala	Copy
+Kaydet...	Save...
+Kopyalandı	Copied
+Metin|*.txt	Text|*.txt
+Kopyalanacak bir şey yok.	There is nothing to copy.
+Panoda metin yok.	There is no text in the clipboard.
+Panoda görsel yok.	There is no image in the clipboard.
+Bu işlem için gereken araç bulunamadı: 	The tool needed for this was not found: 
+Klasör kendi içine kopyalanamaz.	A folder can't be copied into itself.
+Klasör kendi içine taşınamaz.	A folder can't be moved into itself.
+Geri alınacak bir işlem yok.	There is nothing to undo.
+Artık yerinde değil: 	No longer in place: 
+ öğe eski yerine/adına döndü	 items returned to their old place/name
+Bilinmeyen eylem: 	Unknown action: 
+Bu işlem için uygun öğe seçilmedi.	No suitable item is selected for this action.
+İşleniyor	Working
+ öğe	 items
+Dosya panoya kopyalamak için çok büyük (en çok 50 MB).	The file is too large to copy to the clipboard (max 50 MB).
+... (liste kesildi)\r\n	... (list cut short)\r\n
+klasör	folder
+İçerik kopyalandı	Contents copied
+Görsel kopyalandı	Image copied
+Base64 kopyalandı	Base64 copied
+Data URI kopyalandı	Data URI copied
+Ağaç kopyalandı	Tree copied
+Ad listesi kopyalandı	List of names copied
+Geçerli bir ad girilmedi.	Enter a valid name.
+Oluşturuldu: 	Created: 
+Ad kalıbı (# yerine numara gelir):	Name pattern (# becomes the number):
+Klasör #	Folder #
+Kaç klasör?	How many folders?
+ klasör oluşturuldu	 folders created
+Panoda çok fazla satır var (	Too many lines in the clipboard (
+ klasör oluşturulsun mu?\n\n	 folders will be created. Continue?\n\n
+Yıl:	Year:
+ için 12 ay klasörü oluşturuldu	 : 12 month folders created
+Klasör yolu (ör. proje\\src\\img):	Folder path (e.g. project\\src\\img):
+Yol girilmedi.	No path entered.
+Pano 	Clipboard 
+Kaydedildi: 	Saved: 
+Dosya adı (uzantısıyla):	File name (with extension):
+ zaten var.	 already exists.
+Proje adı:	Project name:
+Web projesi hazır: 	Web project ready: 
+def test_ornek():\n    assert True\n	def test_example():\n    assert True\n
+Python projesi hazır: 	Python project ready: 
+Node projesi hazır: 	Node project ready: 
+Resimler	Pictures
+Videolar	Videos
+Müzik	Music
+Belgeler	Documents
+Tablolar	Spreadsheets
+Sunumlar	Presentations
+Arşivler	Archives
+Programlar	Programs
+Kod	Code
+Diğer	Other
+Klasörde ayrılacak dosya yok.	There are no files to sort in this folder.
+ dosya alt klasörlere ayrılacak:\n	 files will be sorted into subfolders:\n
+\n\nGeri alınabilir. Devam edilsin mi?	\n\nYou can undo this. Continue?
+Ayrıldı	Sorted
+Yeni klasörün adı:	Name of the new folder:
+Yeni klasör	New folder
+Taşındı	Moved
+Klasöre alındı	Moved into folder
+ klasörü	 folder
+Üst klasör yok.	There is no parent folder.
+Üst klasöre taşındı	Moved to parent folder
+Nereye taşınsın?	Where should it be moved?
+Öğeler zaten bu klasörde.	The items are already in this folder.
+Nereye kopyalansın?	Where should it be copied?
+Çoğaltıldı	Duplicated
+Yedeklendi	Backed up
+Kısayol oluşturuldu	Shortcut created
+Bağ nereye konsun?	Where should the link go?
+Sembolik bağ istendi: 	Symbolic link requested: 
+Bağ nereye konsun? (aynı sürücü)	Where should the link go? (same drive)
+Sabit bağ oluşturulamadı: 	Could not create hard link: 
+Sabit bağ: 	Hard link: 
+Klasör bağı: 	Folder link: 
+uzantısız	no extension
+Alt klasörlerde dosya yok.	There are no files in the subfolders.
+ dosya alt klasörlerden buraya taşınacak:\n	 files will be moved here from subfolders:\n
+Toplandı	Gathered
+ boş klasör silindi	 empty folders deleted
+Yeniden adlandırıldı	Renamed
+Ad boş kalacağı için atlandı.	Skipped because the name would be empty.
+Aranan:	Find:
+Aranan metin boş.	The search text is empty.
+Yerine:	Replace with:
+Regex kalıbı:	Regex pattern:
+Kalıp boş.	The pattern is empty.
+Yerine ($1, $2 kullanılabilir):	Replace with ($1, $2 can be used):
+Başa eklenecek:	Add to start:
+Sona eklenecek:	Add to end:
+Ad kalıbı (# numara, * eski ad):	Name pattern (# number, * old name):
+Dosya #	File #
+Başlangıç numarası:	Starting number:
+Yeni uzantı (yalnızca ad değişir, içerik dönüşmez):	New extension (only the name changes, the contents are not converted):
+Uzantı değişti	Extension changed
+Tarih eklendi	Date added
+Çekim tarihine göre adlandırıldı	Named by date taken
+Çekim tarihi bilgisi yok.	No date taken information.
+Onaltılık: 	Hex: 
+Kısayolun hedefi bulunamadı: 	Shortcut target not found: 
+Argümanlar:	Arguments:
+Komut boş.	The command is empty.
+Gizlilik değişti	Visibility changed
+Salt okunur değişti	Read-only changed
+Salt okunur kaldırıldı	Read-only removed
+Tarih güncellendi	Date updated
+Yeni tarih (gg.aa.yyyy ss:dd):	New date (dd.mm.yyyy hh:mm):
+Tarih anlaşılamadı.	The date was not understood.
+Tarih ayarlandı	Date set
+Tarihler eşitlendi	Dates matched
+İzinler: 	Permissions: 
+Güvenlik için bu konumda çalışmaz: 	Not available in this location, for safety: 
+Bu öğelerin (ve içindekilerin) sahipliği sana geçecek ve tam denetim verilecek. Devam edilsin mi?	You will become the owner of these items (and their contents) with full control. Continue?
+Özel izinler silinip üst klasörden devralınan izinlere dönülecek. Devam edilsin mi?	Custom permissions will be removed and permissions inherited from the parent folder restored. Continue?
+Bilinmeyen efekt: 	Unknown effect: 
+Ölçüye getirildi	Resized to fit
+Bulanık zemin eklendi	Blurred background added
+ bulanık	 blurred
+Gölge eklendi	Shadow added
+ gölgeli	 shadow
+Polaroid yapıldı	Polaroid made
+ polaroid	 polaroid
+Logo eklendi	Logo added
+Eklenecek logo	Logo to add
+Resim|*.png;*.jpg;*.jpeg;*.webp;*.bmp	Image|*.png;*.jpg;*.jpeg;*.webp;*.bmp
+ logolu	 with logo
+Parçalara bölündü	Split into pieces
+Resim çok küçük.	The image is too small.
+ parçalar	 pieces
+Küçültüldü	Shrunk
+Resim farkı	Image difference
+Görünür fark yok.	No visible difference.
+ (Boyutları farklı: 	 (Sizes differ: 
+ fark	 difference
+Piksellerin %	Different pixels (%): 
+'i farklı: 	 → 
+QR kod okunuyor	Reading QR code
+QR kod bulunamadı.	No QR code found.
+QR içeriği kopyalandı: 	QR contents copied: 
+ palet	 palette
+Dönüştürüldü	Converted
+ hızlı	 fast
+Kare hızı değişti	Frame rate changed
+Gürültü azaltıldı	Noise reduced
+Renkler canlandı	Colours boosted
+canlı	vivid
+Siyah beyaz yapıldı	Made black and white
+Keskinleştirildi	Sharpened
+Aydınlatıldı	Brightened
+aydınlık	bright
+Titreşim giderildi	Stabilised
+ sabit	 stable
+Siyah kenarlar kırpıldı	Black bars cropped
+Kenar algılanamadı.	No edges could be detected.
+Siyah kenar yok.	There are no black bars.
+ kırpılmış	 cropped
+Dikey yapıldı	Made vertical
+ dikey bulanık	 vertical blurred
+Videoya yazılacak metin:	Text to add to the video:
+Yazı eklendi	Text added
+ yazılı	 with text
+Resim|*.png;*.jpg;*.jpeg;*.webp	Image|*.png;*.jpg;*.jpeg;*.webp
+Videoya konacak ses	Audio for the video
+Ses|*.mp3;*.wav;*.m4a;*.flac;*.ogg;*.opus;*.aac	Audio|*.mp3;*.wav;*.m4a;*.flac;*.ogg;*.opus;*.aac
+Ses değişti	Audio replaced
+ yeni ses	 new audio
+Altyazı çıkarıldı	Subtitles extracted
+Videoda ayrı bir altyazı izi yok (görüntüye gömülü olabilir).	The video has no separate subtitle track (they may be part of the picture).
+Altyazı izi eklendi	Subtitle track added
+Aynı adlı .srt bulunamadı.	No .srt with the same name was found.
+ altyazı izli	 with subtitle track
+GIF başlangıcı (sn ya da dk:sn):	GIF start (sec or min:sec):
+Kaç saniye sürsün?	How many seconds long?
+GIF yapıldı	GIF made
+ kesit	 clip
+Sahne kareleri alındı	Scene frames saved
+ sahneler	 scenes
+Toplam kaç kez oynasın?	How many times should it play in total?
+Döngü yapıldı	Loop made
+ x	 x
+Bumerang yapıldı	Boomerang made
+Bumerang için en fazla 1 dakikalık video seç.	Choose a video of at most 1 minute for a boomerang.
+ bumerang	 boomerang
+Son kare alındı	Last frame saved
+ son kare	 last frame
+Her parça kaç saniye olsun?	How many seconds per part?
+Bölündü	Split
+ sn parçalar	 s parts
+parça %03d.mp4	part %03d.mp4
+Etiket ve konum bilgisi silindi	Tags and location data removed
+ temiz	 clean
+Konuşma netleşti	Speech made clearer
+Bas güçlendi	Bass boosted
+Tiz güçlendi	Treble boosted
+Ters çevrildi	Reversed
+Vokal kısıldı	Vocals reduced
+ karaoke	 karaoke
+Bu işlem için iki kanallı (stereo) ses gerekir.	This needs two-channel (stereo) audio.
+Perde değişti	Pitch changed
+ perde	 pitch
+Zil sesi yapıldı	Ringtone made
+ zil	 ringtone
+Dalga resmi hazır	Waveform ready
+ dalga	 waveform
+Spektrum hazır	Spectrum ready
+ spektrum	 spectrum
+Video yapıldı	Video made
+ dalgalı	 waveform video
+Kapak çıkarıldı	Cover extracted
+Dosyada kapak resmi yok.	The file has no cover art.
+ kapak	 cover
+Başlık=title	Title=title
+Sanatçı=artist	Artist=artist
+Albüm=album	Album=album
+ (boş bırakırsan değişmez):	 (leave empty to keep):
+Etiketlendi	Tagged
+ etiketli	 tagged
+Etikete göre adlandırıldı	Named from tags
+Dosyada başlık etiketi yok.	The file has no title tag.
+Kaç eşit parça?	How many equal parts?
+ parça 	 part 
+Sessizliklerden bölündü	Split at silences
+Bölünecek bir sessizlik bulunamadı.	No silence was found to split at.
+ bölüm 	 section 
+Sayfa aralığı geçersiz: 	Invalid page range: 
+Bu karakter PDF'e yazılamıyor: 	This character can't be written to the PDF: 
+Döndürüldü	Rotated
+ döndürülmüş	 rotated
+Sayfa numarası eklendi	Page numbers added
+ numaralı	 numbered
+Sayfalara yazılacak filigran:	Watermark for the pages:
+Metin boş.	The text is empty.
+Filigran eklendi	Watermark added
+ filigranlı	 watermarked
+Sayfalar ayrıldı	Pages separated
+PDF tek sayfa.	The PDF has only one page.
+ çift sayfalar	 even pages
+ tek sayfalar	 odd pages
+Silinecek sayfalar (1-	Pages to delete (1-
+ arası, ör. 2,5-7):	, e.g. 2,5-7):
+Bütün sayfalar silinemez.	You can't delete every page.
+ eksiltilmiş	 reduced
+ sayfa çıkarıldı: 	 pages removed: 
+Sıra ters çevrildi	Order reversed
+ ters	 reversed
+Her dosyada kaç sayfa olsun?	How many pages per file?
+A4 yapıldı	Made A4
+Yerleştirildi	Arranged
+Tek resim yapıldı	Made one image
+Tek resim için en fazla 40 sayfa.	At most 40 pages for a single image.
+ uzun	 long
+Office belgesi değil: 	Not an Office document: 
+ kurulu değil.	 is not installed.
+Dosya açılamadı (eski biçim ya da parolalı).	The file could not be opened (old format or password-protected).
+PDF yapıldı	Made PDF
+Yeni biçime çevrildi	Converted to new format
+HTML yapıldı	Made HTML
+CSV yapıldı	Made CSV
+Slaytlar resme çevrildi	Slides saved as images
+ slaytlar	 slides
+Slayt 	Slide 
+Birleşik.docx	Merged.docx
+Belgeler birleşti	Documents merged
+Metin çıkarıldı	Text extracted
+Belgede metin yok.	The document has no text.
+Resimler çıkarıldı	Images extracted
+Belgede resim yok.	The document has no images.
+ resimler	 images
+Belge bilgileri	Document details
+Başlık	Title
+Yazan	Author
+Son kaydeden	Last saved by
+Oluşturma	Created
+Değiştirme	Modified
+Kurum	Company
+Sayfa	Pages
+Kelime	Words
+Slayt	Slides
+Kişisel bilgiler silindi	Personal data removed
+Geçersiz XML: 	Invalid XML: 
+Büyük harf yapıldı	Changed to upper case
+Küçük harf yapıldı	Changed to lower case
+Baş harfler büyütüldü	Changed to title case
+Türkçe harfler sadeleşti	Turkish letters simplified
+URL çözüldü	URL decoded
+HTML için kaçışlandı	Escaped for HTML
+HTML kaçışları çözüldü	HTML unescaped
+Fazla boşluklar silindi	Extra spaces removed
+XML güzelleştirildi	XML prettified
+Satırlar karıştırıldı	Lines shuffled
+Satırlar URL için kodlandı	Lines URL-encoded
+Satır başlarına eklendi	Added to line starts
+Her satırın başına eklenecek:	Add to the start of each line:
+Satır sonlarına eklendi	Added to line ends
+Her satırın sonuna eklenecek:	Add to the end of each line:
+Değiştirildi	Replaced
+Regex hatalı: 	Regex error: 
+Hiç bulunamadı.	Nothing was found.
+ sonuç kopyalandı	 results copied
+En sık geçen kelimeler	Most common words
+Kelime yok.	No words.
+Hata satırları (	Error lines (
+Hata satırı yok.	No error lines.
+YAML yapıldı	Made YAML
+Excel'e uygun kaydedildi	Saved for Excel
+ excel	 excel
+Markdown tablosu yapıldı	Made Markdown table
+CSV boş.	The CSV is empty.
+CSV özeti	CSV summary
+: veri yok\r\n	: no data\r\n
+ satır, 	 rows, 
+ sütun)\r\n	 columns)\r\n
+, farklı 	, distinct 
+, en çok 	, max 
+Biçimsiz metne çevrildi	Converted to plain text
+Boşluklar temizlendi	Spaces cleaned up
+Sıralandı	Sorted
+Yinelenenler silindi	Duplicates removed
+Tek satır yapıldı	Made single line
+Tırnaklı liste yapıldı	Made quoted list
+Web uyumlu yapıldı	Made web-friendly
+JSON güzelleştirildi	JSON prettified
+URL için kodlandı	URL-encoded
+Base64 yapıldı	Base64 encoded
+Base64 çözüldü	Base64 decoded
+Panodaki metin geçerli Base64 değil ya da metin içermiyor.	The clipboard text is not valid Base64, or does not contain text.
+İzleme ekleri silindi	Tracking removed
+Panoda sayı yok.	There are no numbers in the clipboard.
+ sayının toplamı kopyalandı: 	 numbers added up and copied: 
+ satır	 lines
+Panodaki görselde yazı bulunamadı.	No text was found in the clipboard image.
+Yazı kopyalandı (	Text copied (
+Pano temizlendi	Clipboard cleared
+Parola kaç karakter olsun?	How many characters should the password have?
+ karakterlik parola kopyalandı (pano geçmişine yazılmadı)	-character password copied (not saved in clipboard history)
+Kopyalandı: 	Copied: 
+d MMMM yyyy, dddd	dddd, d MMMM yyyy
+Kaç paragraf?	How many paragraphs?
+ paragraf kopyalandı	 paragraphs copied
+Wi-Fi ağının adı:	Wi-Fi network name:
+Ağ adı boş.	The network name is empty.
+Wi-Fi parolası (QR kodun içine yazılır):	Wi-Fi password (will be stored in the QR code):
+Panoda bir web adresi yok.	There is no web address in the clipboard.
+Eklenti adı:	Extension name:
+Tarayıcı eklentisi hazır: 	Browser extension ready: 
+Pano: 	Clipboard: 
+Metin QR kod için çok uzun (en çok 1600 bayt).	The text is too long for a QR code (max 1600 bytes).
+Karşılaştırılıyor	Comparing
+Boş dosya	Empty file
+Bilinmeyen ikili dosya	Unknown binary file
+Düz metin	Plain text
+1 MB altı	Under 1 MB
+1 GB üstü	Over 1 GB
+Her klasörde kaç dosya olsun?	How many files per folder?
+Grup 	Group 
+Kaç günden beri değişmeyenler \"Eski\" klasörüne taşınsın?	Move files unchanged for how many days to the \"Old\" folder?
+Bu kadar eski dosya yok.	There are no files that old.
+ dosya \"Eski\" klasörüne taşınacak. Geri alınabilir. Devam edilsin mi?	 files will be moved to the \"Old\" folder. You can undo this. Continue?
+Eski	Old
+ yapısı	 structure
+ klasörlük yapı oluşturuldu: 	 folders created in structure: 
+Yedek nereye alınsın?	Where should the backup go?
+Yedek, klasörün kendi içine alınamaz.	The backup can't go inside the folder itself.
+Yeni ve değişen dosyalar kopyalanacak:\n	New and changed files will be copied:\n
+\n\nHedefteki hiçbir dosya silinmez; daha yeni olanlara dokunulmaz.	\n\nNothing in the destination is deleted, and newer files there are left alone.
+Yedekleniyor	Backing up
+Bazı dosyalar kopyalanamadı:\n	Some files could not be copied:\n
+Yedek güncel, 	Backup is up to date, 
+ dosya kopyalandı: 	 files copied: 
+Yinelenen dosya yok.	There are no duplicate files.
+ fazla kopya (	 extra copies (
+) Geri Dönüşüm Kutusu'na atılacak. Her gruptan en eski dosya kalır.\n\n	) will go to the Recycle Bin. The oldest file in each group stays.\n\n
+Çöpe atıldı	Recycled
+Panoda 	The clipboard has 
+ satır var ama 	 lines, but 
+ öğe seçili.	 items are selected.
+Baştan kaç karakter silinsin?	How many characters to remove from the start?
+Sondan kaç karakter silinsin?	How many characters to remove from the end?
+Tarih sırasına göre numaralandı	Numbered by date
+Çözünürlük eklendi	Resolution added
+Özetle adlandırıldı	Named by hash
+Gerçek dosya türü	Real file type
+\r\n  İçerik : 	\r\n  Contents  : 
+\r\n  Uzantı : 	\r\n  Extension : 
+   DİKKAT: uzantı içerikle uyuşmuyor (beklenen: 	   WARNING: the extension does not match the contents (expected: 
+İçindeki yazılar: 	Text inside: 
+Okunabilir yazı yok.	No readable text.
+sağlam	OK
+Dosyada özet satırı yok.	The file has no hash lines.
+Hepsi sağlam	All OK
+SORUN VAR	PROBLEM FOUND
+ sağlam, 	 OK, 
+Bu programın internete çıkışı Windows Güvenlik Duvarı'nda engellensin mi?\n\n	Block this program's internet access in Windows Firewall?\n\n
+\n\nAynı menüden geri alabilirsin.	\n\nYou can undo this from the same menu.
+İnternet erişimi engellendi: 	Internet access blocked: 
+RightMaxx'in koyduğu engel kaldırıldı: 	The block added by RightMaxx was removed: 
+Benzer resimler	Similar images
+Resimler inceleniyor	Examining images
+ benzer grup\r\n\r\n	 similar groups\r\n\r\n
+Bir yıldır değişmeyenler	Unchanged for a year
+Aylara göre dağılım	Breakdown by month
+ dosya	 files
+Bozuk kısayollar	Broken shortcuts
+Yapılacak notları	To-do notes
+Klasörün durumu kaydediliyor	Saving the folder state
+ dosyanın durumu kaydedildi; sonra \"Kayıttan beri ne değişti?\" ile karşılaştır	 files recorded; compare later with \"What changed since then?\"
+Bu klasör için kayıt yok. Önce \"Klasörün durumunu kaydet\" seç.	There is no record for this folder. First choose \"Save folder state\".
+Kayıttan beri: 	Since the record: 
+Eklenen	Added
+Silinen	Deleted
+Değişen	Changed
+Tamam.	Done.
+Katkı yapanlar	Contributors
+Commit yok.	No commits.
+Birleştirilmiş dallar	Merged branches
+Yok.	None.
+Bugünkü commitler	Today's commits
+Bugün commit yok.	No commits today.
+Depo boyutu	Repository size
+Dal grafiği	Branch graph
+Geçilecek dal (	Branch to switch to (
+Böyle bir yerel dal yok: 	There is no such local branch: 
+Geçilen dal: 	Switched to: 
+Yeni etiket (ör. v1.2.0):	New tag (e.g. v1.2.0):
+Geçersiz etiket.	Invalid tag.
+Etiket oluşturuldu: 	Tag created: 
+Geçmişte aranacak kod parçası:	Code to search for in history:
+Bu metni ekleyen ya da silen commitler	Commits that add or remove this text
+Bulunamadı.	Not found.
+Kaydedilmemiş değişiklik yok.	There are no unsaved changes.
+Bu klasörde package.json yok.	There is no package.json in this folder.
+npm betikleri	npm scripts
+Betik yok.	No scripts.
+Bu klasörde .env yok.	There is no .env in this folder.
+Değerler boşaltılarak oluşturuldu: 	Created with values removed: 
+Hangi port?	Which port?
+Port 	Port 
+Bu portu kimse kullanmıyor.	Nobody is using this port.
+Ağ bağlantıları	Network connections
+DİNLEYEN PORTLAR\r\n	LISTENING PORTS\r\n
+\r\n\r\nAÇIK BAĞLANTILAR\r\n	\r\n\r\nOPEN CONNECTIONS\r\n
+İnternete ulaşılamadı.	The internet could not be reached.
+Dış IP kopyalandı: 	Public IP copied: 
+Adres:	Address:
+Geçersiz adres.	Invalid address.
+Yönetici olarak çalıştırılsın mı?\n\n	Run as administrator?\n\n
+Bellek kullanımı	Memory use
+Toplam: 	Total: 
+Yüklü programlar (	Installed programs (
+Açılışta çalışanlar	Runs at startup
+winget'in bulduğu bütün güncellemeler kurulsun mu? Bir terminal penceresinde çalışır.	Install every update winget finds? It runs in a terminal window.
+Kaç dakika uyanık kalsın?	How many minutes should it stay awake?
+Bilgisayar uyanık tutuluyor	Keeping the computer awake
+'e kadar. Bitirmek için İptal'e bas.	is the end time. Press Cancel to stop.
+Uyanık tutma bitti	Keep awake ended
+Resim tek renk, kırpılacak içerik yok.	The image is a single colour, there is nothing to crop.
+PDF hazırlanıyor	Preparing PDF
+OCR başarısız: 	OCR failed: 
+Windows'ta OCR dil paketi kurulu değil (Ayarlar > Zaman ve dil > Dil).	Windows has no OCR language pack installed (Settings > Time & language > Language).
+ yapıldı	 created
+Boyutlandırıldı	Resized
+Boyut: 1600 (en uzun kenar), %40 ya da 800x600:	Size: 1600 (longest side), %40 or 800x600:
+Boyut anlaşılamadı: 	The size was not understood: 
+yüzde	percent
+Kırpıldı	Cropped
+Kenarlar kırpıldı	Borders trimmed
+Kareye tamamlandı	Padded to square
+ kare	 square
+Efekt uygulandı	Effect applied
+Köşeler yuvarlatıldı	Corners rounded
+ yuvarlak	 rounded
+Çerçeve eklendi	Border added
+ çerçeveli	 bordered
+Zemin saydam yapıldı	Background made transparent
+ saydam	 transparent
+Sıkıştırıldı	Compressed
+ sıkışık	 compressed
+En fazla kaç KB olsun?	At most how many KB?
+Hedef boyuta indirildi	Shrunk to target size
+ küçük	 small
+Bu kadar küçültülemedi.	It can't be made that small.
+Filigran metni:	Watermark text:
+Birleştiriliyor	Joining
+Birleşik.png	Joined.png
+Kare süresi (milisaniye):	Frame time (milliseconds):
+GIF hazırlanıyor	Preparing GIF
+Animasyon.gif	Animation.gif
+Favicon seti hazır: 	Favicon set ready: 
+Yazı okunuyor	Reading text
+Resimde yazı bulunamadı.	No text was found in the image.
+Yazı çıkarıldı	Text extracted
+Yazı bulunamadı.	No text was found.
+Bilgiler temizlendi	Data removed
+  Çözünürlük : 	  Resolution : 
+ dpi	 dpi
+Üretici	Maker
+Model	Model
+Yazılım	Software
+Çekim	Taken
+VAR (paylaşmadan önce temizle)	YES (remove before sharing)
+Resim bilgileri	Image details
+Arka plan ayarlanamadı.	The background could not be set.
+Arka plan değişti	Background changed
+Boyut çok büyük (en fazla 20000 px).	The size is too large (max 20000 px).
+Süre okunamadı.	The duration could not be read.
+Zaman anlaşılamadı: 	The time was not understood: 
+Başlangıç (sn, dk:sn ya da sa:dk:sn):	Start (sec, min:sec or h:min:sec):
+Bitiş (boş bırakılırsa sona kadar):	End (leave empty for the end of the file):
+Bitiş başlangıçtan sonra olmalı.	The end must be after the start.
+Kesildi	Trimmed
+Video bu boyut için çok uzun; önce kes ya da daha büyük hedef seç.	The video is too long for this size; trim it first or choose a larger target.
+Bilinmeyen biçim: 	Unknown format: 
+En fazla kaç MB olsun?	At most how many MB?
+ dikey	 vertical
+Hız değişti	Speed changed
+ video	 videos
+Birleşik.mp4	Joined.mp4
+Bölünüyor	Splitting
+Parça 	Part 
+ parça oluşturuldu	 parts created
+Tersten oynatma belleğe sığmaz; en fazla 3 dakikalık video seç.	Reverse playback won't fit in memory; choose a video of at most 3 minutes.
+Ses çıkarıldı	Audio extracted
+Videoda ses yok.	The video has no audio.
+Ses kaldırıldı	Audio removed
+ sessiz	 muted
+Ses eşitlendi	Volume normalised
+ eşit	 normalised
+Kare alındı	Frame saved
+Kareler alındı	Frames saved
+ kareler	 frames
+Önizleme hazır	Contact sheet ready
+ önizleme	 preview
+Altyazı gömüldü	Subtitles burned in
+ altyazılı	 subtitled
+Medya bilgileri	Media details
+\r\n  dosya boyutu=	\r\n  file size=
+\r\n  süre=	\r\n  duration=
+ ses	 audio files
+Birleşik.mp3	Joined.mp3
+Ses yükseltildi	Volume increased
+yüksek	louder
+Sessizlik atıldı	Silence trimmed
+kırpılmış	trimmed
+Mono yapıldı	Made mono
+ mono	 mono
+Geçiş eklendi	Fade added
+ geçişli	 faded
+PDF parolalı ya da girilen parola yanlış.	The PDF is password-protected or the password is wrong.
+PDF açılamadı (bozuk olabilir).	The PDF could not be opened (it may be damaged).
+PDF işlenemedi: 	The PDF could not be processed: 
+Sayfa sayısı okunamadı (parolalı olabilir).	The page count could not be read (it may be password-protected).
+Birleşik.pdf	Merged.pdf
+PDF birleştiriliyor	Merging PDFs
+Sayfalara ayrıldı	Split into pages
+ sayfalar	 pages
+Sayfa *.pdf	Page *.pdf
+Sayfalar (1-	Pages (1-
+ arası, ör. 1,3,5-8):	, e.g. 1,3,5-8):
+ s	 p
+Zaten olabildiğince küçük, yeni dosya oluşturulmadı.	Already as small as possible, no new file was created.
+Gri yapıldı	Made greyscale
+ gri	 grey
+Resimlere çevrildi	Converted to images
+Sayfa *.	Page *.
+Metne çevrildi	Converted to text
+PDF'de metin yok (taranmış olabilir): OCR seçeneğini kullan.	The PDF has no text (it may be scanned): use the OCR option.
+OCR ile okundu	Read with OCR
+ ocr	 ocr
+Parola kondu	Password set
+ parolalı	 protected
+Parola kaldırıldı	Password removed
+ parolasız	 unprotected
+PDF bilgileri	PDF details
+ sayfa	 pages
+PDF parolasında yalnız İngilizce harf, rakam ve işaret kullanılabilir (boşluk yok).	A PDF password can only contain English letters, digits and symbols (no spaces).
+Dosya metin işlemi için çok büyük (en çok 200 MB).	The file is too large for text tools (max 200 MB).
+Bu bir metin dosyası değil.	This is not a text file.
+Bazı karakterler bu kodlamada yok; dosya değiştirilmedi.	Some characters do not exist in this encoding; the file was not changed.
+Geçersiz JSON: 	Invalid JSON: 
+Dosyalar satır satır karşılaştırmak için çok farklı/büyük.	The files are too different or too large to compare line by line.
+Satırlar aynı.	The lines are the same.
+ satır silinmiş, 	 lines deleted, 
+ satır eklenmiş\r\n\r\n	 lines added\r\n\r\n
+Kodlama değişti	Encoding changed
+Satır sonları değişti	Line endings changed
+Sekmeler değişti	Tabs changed
+Boş satırlar silindi	Blank lines removed
+Boşluklar silindi	Spaces removed
+Numaralandı	Numbered
+Arama: 	Search: 
+ satır)	 lines)
+  Satır            : 	  Lines            : 
+  Boşluksuz        : 	  Without spaces   : 
+  Satır sonu       : 	  Line endings     : 
+Metin istatistiği	Text statistics
+Birleşik	Merged
+Her parçada kaç satır olsun?	How many lines per part?
+ parça çıkardı; satır sayısını artır.	 parts would be made; increase the line count.
+ parçaya bölündü	 parts created
+Fark: 	Difference: 
+JSON küçültüldü	JSON minified
+Geçerli JSON	Valid JSON
+JSON, nesnelerden oluşan bir dizi olmalı: [{...}, {...}]	The JSON must be an array of objects: [{...}, {...}]
+JSON yapıldı	Made JSON
+CSV'de başlık ve en az bir satır olmalı.	The CSV needs a header and at least one row.
+Dosya geçerli Base64 içermiyor.	The file does not contain valid Base64.
+ çözülmüş	 decoded
+Parola yanlış ya da gerekli.	The password is wrong or missing.
+Sıkıştırılıyor	Compressing
+Çıkarıldı	Extracted
+Nereye çıkarılsın?	Extract to where?
+Çıkarıldı, arşiv çöpe atıldı	Extracted, archive recycled
+Arşiv içeriği	Archive contents
+Sağlam	Not damaged
+ZIP yapıldı	Made ZIP
+Her parça kaç MB olsun?	How many MB per part?
+Bu dosya RightMaxx ile şifrelenmemiş.	This file was not encrypted with RightMaxx.
+Parola yanlış ya da dosya bozulmuş.	The password is wrong or the file is damaged.
+ hesaplanıyor	 being calculated
+ kopyalandı	 copied
+Özetler hesaplanıyor	Calculating hashes
+Dosya özetleri	File hashes
+Panoda MD5/SHA özeti yok.	There is no MD5/SHA hash in the clipboard.
+Doğrulanıyor	Verifying
+Eşleşiyor	Match
+EŞLEŞMİYOR	NO MATCH
+Dosya özgün: özetler aynı.	The file is genuine: the hashes are the same.
+DİKKAT: Dosya beklenenden farklı!	WARNING: the file is not the expected one!
+\r\n\r\nTür    : 	\r\n\r\nType      : 
+.sha256 oluşturuldu	.sha256 created
+Karşılaştırma	Comparison
+İki dosya birebir AYNI.	The two files are IDENTICAL.
+Dosyalar FARKLI.	The files are DIFFERENT.
+Şifrelendi (özgün dosya duruyor)	Encrypted (the original file is still there)
+Çözüldü	Decrypted
+Bu dosyalar GERİ GETİRİLEMEZ biçimde silinecek:\n\n	These files will be deleted BEYOND RECOVERY:\n\n
+\n\nNot: SSD'lerde üzerine yazma eski kopyaların silindiğini kesin garanti etmez.	\n\nNote: on SSDs, overwriting does not guarantee that old copies are gone.
+Kalıcı silindi	Permanently deleted
+Windows Defender bulunamadı.	Windows Defender was not found.
+Tarandı, tehdit bulunmadı	Scanned, no threats found
+TEHDİT BULUNDU. Ayrıntı: Windows Güvenliği > Koruma geçmişi	THREAT FOUND. Details: Windows Security > Protection history
+Tarama yapılamadı: 	The scan could not be done: 
+Engel kaldırıldı	Unblocked
+Engel kaldırılamadı.	Could not be unblocked.
+Dijital imza: 	Digital signature: 
+İnceleniyor	Examining
+Hiçbir şey bulunamadı.	Nothing was found.
+Denetim başlatılamadı.	The check could not be started.
+Dosya denetlenemedi.	The file could not be checked.
+Liste alınamadı (	The list could not be read (
+Liste alınamadı.	The list could not be read.
+Boyut hesaplanıyor	Calculating size
+Toplam boyut	Total size
+Alt klasör boyutları	Subfolder sizes
+(doğrudan bu klasördeki dosyalar)	(files directly in this folder)
+En büyük dosyalar	Largest files
+Uzantı dağılımı	Breakdown by extension
+Son değişen dosyalar	Recently changed files
+Yinelenen dosyalar	Duplicate files
+ grup, fazladan kaplanan alan: 	 groups, space wasted: 
+Boş öğeler	Empty items
+klasör  	folder  
+Uzun yollar	Long paths
+Klasör farkı	Folder difference
+Yalnız 	Only in 
+İçeriği farklı	Different contents
+Dosyayı kullananlar	Who is using the file
+    Kullanan yok	    Nobody is using it
+Kod satırları	Lines of code
+ dolu satır (node_modules, .git, bin gibi klasörler hariç)	 non-empty lines (folders such as node_modules, .git and bin are excluded)
+Arama	Search
+Dosyaların içinde aranacak metin:	Text to search for inside files:
+ eşleşme\r\n\r\n	 matches\r\n\r\n
+Liste hazırlanıyor	Preparing list
+Klasör ağacı.txt	Folder tree.txt
+Dosya listesi.	File list.
+Yol;Ad;Uzantı;Bayt;Değiştirilme\r\n	Path;Name;Extension;Bytes;Modified\r\n
+Git durumu	Git status
+Temiz.	Clean.
+Git farkı	Git diff
+Git geçmişi	Git history
+Dallar	Branches
+Dal yok.	No branches.
+Geçmiş: 	History: 
+Uzak depo tanımlı değil.	No remote is defined.
+' dalı 	' branch → 
+ adresine gönderilsin mi?\n	 \nPush to this address?\n
+Kaydedilecek değişiklik yok.	There are no changes to commit.
+ değişiklik kaydedilecek. Commit mesajı:	 changes will be committed. Commit message:
+Mesaj boş olamaz.	The message can't be empty.
+Commit yapıldı: 	Committed: 
+Yeni dalın adı:	Name of the new branch:
+Geçersiz dal adı.	Invalid branch name.
+Yeni dal: 	New branch: 
+Son commit geri alınacak (dosyaların değişmez, değişiklikler hazır bekler):\n\n	The last commit will be undone (your files do not change, the changes stay staged):\n\n
+Son commit geri alındı	Last commit undone
+Uzak depo bir web adresi değil: 	The remote is not a web address: 
+Panoda bir git adresi yok.	There is no git address in the clipboard.
+Klonlansın mı?\n	Clone this?\n
+Klonlandı: 	Cloned: 
+Bu klasördeki TÜM dosyalar aynı ağdaki herkes tarafından görülebilecek:\n	ALL files in this folder will be visible to everyone on the same network:\n
+\n\nAçılacak pencereyi kapatınca paylaşım biter.	\n\nSharing ends when you close the window that opens.
+Yayında: 	Now serving: 
+ (kopyalandı)	 (copied)
+Aranıyor	Searching
+Silinecek klasör bulunamadı.	No folders to delete were found.
+ klasör (	 folders (
+) Geri Dönüşüm Kutusu'na atılacak:\n\n	) will go to the Recycle Bin:\n\n
+Ağ bağlantısı yok.	There is no network connection.
+Gizli dosyalar görünüyor	Hidden files are now shown
+Gizli dosyalar gizlendi	Hidden files are now hidden
+Uzantılar görünüyor	Extensions are now shown
+Uzantılar gizlendi	Extensions are now hidden
+Açık tema	Light theme
+Koyu tema	Dark theme
+Ağ özeti	Network summary
+\r\n  Ağ geçidi : 	\r\n  Gateway   : 
+\r\n  Hız       : 	\r\n  Speed     : 
+DNS önbelleği temizlendi	DNS cache flushed
+Kayıtlı Wi-Fi ağları	Saved Wi-Fi networks
+Geri Dönüşüm Kutusu kalıcı olarak boşaltılsın mı? Bu geri alınamaz.	Permanently empty the Recycle Bin? This can't be undone.
+Boşaltılamadı.	It could not be emptied.
+Geri Dönüşüm Kutusu boşaltıldı	Recycle Bin emptied
+Geçici dosyalar taranıyor	Scanning temporary files
+7 günden eski geçici dosya yok.	There are no temporary files older than 7 days.
+ eski geçici dosya (	 old temporary files (
+) kalıcı olarak silinsin mi?\n	) will be permanently deleted. Continue?\n
+ dosya silindi, 	 files deleted, 
+ boşaldı	 freed
+Disk doluluğu	Disk usage
+  boş 	  free 
+Bilgisayar özeti	Computer summary
+Bilgisayar : 	Computer   : 
+\r\nİşlemci    : 	\r\nProcessor  : 
+\r\nEkran kartı: 	\r\nGraphics   : 
+\r\nAçık süre  : 	\r\nUptime     : 
+Explorer yeniden başlatılsın mı? Açık klasör pencereleri kapanır.	Restart Explorer? Open folder windows will close.
+Kaç dakika sonra kapansın?	Shut down after how many minutes?
+Bilgisayar 	The computer will shut down in 
+ dakika sonra kapanacak	 minutes
+Kapatma iptal edildi	Shutdown cancelled
+Bilgisayar yeniden başlayıp BIOS/UEFI ayarları açılsın mı? Kaydedilmemiş işlerini kaydet.	Restart the computer and open the BIOS/UEFI settings? Save your work first.
+Bilgisayar yeniden başlayıp gelişmiş başlangıç seçenekleri açılsın mı? Kaydedilmemiş işlerini kaydet.	Restart the computer and open the advanced startup options? Save your work first.
+Bilgisayar yeniden başlatılsın mı? Kaydedilmemiş işlerini kaydet.	Restart the computer? Save your work first.
+Bilgisayar kapatılsın mı? Kaydedilmemiş işlerini kaydet.	Shut down the computer? Save your work first.
+Bilinmeyen güç eylemi.	Unknown power action.
+Masaüstü bulunamadı.	The desktop was not found.
+Masaüstü simgeleri değişti	Desktop icons changed
+<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Başlık</title>\n</head>\n<body>\n\n</body>\n</html>\n	<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Title</title>\n</head>\n<body>\n\n</body>\n</html>\n
+# Proje adı\n\nKısa açıklama.\n\n## Kurulum\n\n## Kullanım\n	# Project name\n\nShort description.\n\n## Installation\n\n## Usage\n
+<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<kok>\n\n</kok>\n	<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<root>\n\n</root>\n
+ <ad>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n	 <name>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n
+<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\">\n<title>	<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>
+<!DOCTYPE html>\n<html lang=\"tr\"><head><meta charset=\"UTF-8\"><title>	<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"UTF-8\"><title>
+</p><table><tr><th>Dosya</th><th>Boyut</th><th>Değiştirilme</th></tr>\n	</p><table><tr><th>File</th><th>Size</th><th>Modified</th></tr>\n
+'; \"Durum   : $($s.Status)`nAçıklama: $($s.StatusMessage)`nİmzalayan: $($s.SignerCertificate.Subject)`nVeren   : $($s.SignerCertificate.Issuer)`nGeçerli : $($s.SignerCertificate.NotAfter)\"	'; \"Status  : $($s.Status)`nMessage : $($s.StatusMessage)`nSigner   : $($s.SignerCertificate.Subject)`nIssuer  : $($s.SignerCertificate.Issuer)`nValid to: $($s.SignerCertificate.NotAfter)\"
+  <h1>Merhaba</h1>\n  <script src=\"popup.js\"></script>\n</body>	  <h1>Hello</h1>\n  <script src=\"popup.js\"></script>\n</body>
+ - kopya	 - copy
+ (ilk 64 KB)	 (first 64 KB)
+ az renk	 fewer colours
+sahne %03d.jpg	scene %03d.jpg
+kare %04d.jpg	frame %04d.jpg
+ - sayfa 	 - page 
+TASLAK	DRAFT
+ dolu 	 filled 
+, ortalama 	, average 
+, toplam 	, total 
+, en az 	, min 
+ (ortalama 	 (average 
+ karakter, 	 characters, 
+ kelime, 	 words, 
+ karakter)	 characters)
+eklentim	my-extension
+yeni-proje	new-project
+yeni.	new.
+(yok)	(none)
+BULUNAMADI	NOT FOUND
+BOZUK	DAMAGED
+ dosya, 	 files, 
+degisiklik 	changes 
+  Boyut      : 	  Size       : 
+  Dosya      : 	  File       : 
+  Konum      : 	  Location   : 
+  Kelime           : 	  Words            : 
+  Karakter         : 	  Characters       : 
+  Kodlama          : 	  Encoding         : 
+ dosya  	 files  
+ bayt), 	 bytes), 
+dosya   	file    
+.gitignore'a eklendi: 	Added to .gitignore: 
+ ve 	 and 
+ sorunlu\r\n\r\n	 with problems\r\n\r\n
+ not\r\n\r\n	 notes\r\n\r\n
+\r\nDosya  : 	\r\nFile      : 
+\r\nPano   : 	\r\nClipboard : 
+\n... toplam 	\n... in total 
+ dosya\r\n\r\n	 files\r\n\r\n
+\r\nBellek     : 	\r\nMemory     : 
+\r\nAnakart    : 	\r\nMotherboard: 
+PNG resmi	PNG image
+JPEG resmi	JPEG image
+GIF resmi	GIF image
+WebP resmi	WebP image
+WAV sesi	WAV audio
+AVI videosu	AVI video
+AVIF resmi	AVIF image
+HEIC resmi	HEIC image
+M4A sesi	M4A audio
+QuickTime videosu	QuickTime video
+MP4 videosu	MP4 video
+PDF belgesi	PDF document
+ZIP tabanlı dosya	ZIP-based file
+RAR arşivi	RAR archive
+7-Zip arşivi	7-Zip archive
+GZIP arşivi	GZIP archive
+Windows programı	Windows program
+MP3 sesi	MP3 audio
+FLAC sesi	FLAC audio
+OGG sesi	OGG audio
+Matroska/WebM videosu	Matroska/WebM video
+Eski Office ya da MSI	Old Office or MSI
+SQLite veritabanı	SQLite database
+TIFF/RAW resmi	TIFF/RAW image
+BMP resmi	BMP image
+Windows simgesi	Windows icon
+Web yazı tipi	Web font
+Windows kısayolu	Windows shortcut
+TAR arşivi	TAR archive
+RTF belgesi	RTF document
+temiz	clean
+gri	grey
+keskin	sharp
+net	clear
+bas	bass
+tiz	treble
+ters	reversed
+sicak	warm
+soguk	cool
+canli	vivid
+mozaik	pixelated
+vinyet	vignette
+otomatik	auto
+belge	scanned
+sepya	sepia
+negatif	inverted
+parlak	bright
+kontrast	contrast
+bulanik	blurred
+yok	none
+Dil: Türkçe	Language: English
+--- Sayfa 	--- Page 
+  <link rel=\"stylesheet\" href=\"css/stil.css\">\n</head>	  <link rel=\"stylesheet\" href=\"css/style.css\">\n</head>
+  <script src=\"js/uygulama.js\"></script>\n</body>	  <script src=\"js/app.js\"></script>\n</body>
+css\\stil.css	css\\style.css
+js\\uygulama.js	js\\app.js
+Office yanıt vermediği için kapatıldı.	Office was closed because it stopped responding.

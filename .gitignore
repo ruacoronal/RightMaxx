@@ -1,0 +1,11 @@
+# Derleme ciktisi (araclar.txt bilgisayara ozel yollar icerir)
+cikti/
+target/
+
+# Kurulumun ve calismanin urettikleri
+veri/
+kurulum.json
+menu.yedek-*.txt
+
+__pycache__/
+*.pyc
