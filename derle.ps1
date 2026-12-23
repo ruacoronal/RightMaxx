@@ -1,4 +1,4 @@
-﻿# Kaynaktan derler: cikti\RightMaxx.exe, cikti\RightMaxx.dll, cikti\menu.txt, cikti\araclar.txt
+﻿# Kaynaktan derler: cikti\RightMaxx.exe, cikti\RightMaxx.dll, cikti\menu.txt, cikti\araclar.txt ve hepsini iceren cikti\RightMaxx-Setup.exe
 param([switch]$SadeceMotor)
 $ErrorActionPreference = 'Stop'
 $kok = $PSScriptRoot
@@ -20,4 +20,8 @@ if (-not $SadeceMotor) {
 }
 Copy-Item "$kok\menu.txt" $cikti -Force
 Start-Process "$cikti\RightMaxx.exe" '--araclar' -Wait -WindowStyle Hidden
+# Kurulum exe'si: araclar.txt girmez, o liste her bilgisayarda yeniden cikarilir.
+$gomulu = 'RightMaxx.exe','RightMaxx.dll','menu.txt' | ForEach-Object { "/resource:$cikti\$_,$_" }
+& "$fw\csc.exe" /nologo /codepage:65001 /optimize+ /platform:x64 /target:winexe "/win32manifest:$kok\motor\RightMaxx.manifest" "/win32icon:$kok\kurulum\rightmaxx.ico" "/resource:$kok\kurulum\rightmaxx.ico,simge" @gomulu "/out:$cikti\RightMaxx-Setup.exe" /r:System.Web.Extensions.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll "$kok\kurulum\Kurulum.cs"
+if ($LASTEXITCODE -ne 0) { throw 'Kurulum exe derlenemedi.' }
 "Hazir: $cikti"

@@ -8,16 +8,26 @@ Adds a single **RightMaxx** submenu to the right-click menu: 645 commands that c
 
 ## Install
 
-You need 64-bit Windows 10/11 and [Rust](https://rustup.rs). Tested with the `x86_64-pc-windows-gnu` toolchain. The C# compiler comes with Windows.
+Download `RightMaxx-Setup.exe` from the [latest release](../../releases/latest) and run it. You need 64-bit Windows 10/11 (ARM is not supported).
+It asks for no administrator rights and installs into `%USERPROFILE%\RightMaxx`. Install updates the same way; an edited menu is backed up.
+
+The file is not digitally signed, so Windows may show "Windows protected your PC" the first time you open it.
+
+**Remove:** Windows Settings > Apps > Installed apps > RightMaxx. Your backups and edited menu are kept.
+
+**Silent install:** `RightMaxx-Setup.exe /sessiz [/hedef=folder]`; to remove, `/kaldir /sessiz`.
+
+### Build from source
+
+You need [Rust](https://rustup.rs) (tested with the `x86_64-pc-windows-gnu` toolchain). The C# compiler comes with Windows.
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\derle.ps1   # build
-powershell -ExecutionPolicy Bypass -File .\kur.ps1     # install
+powershell -ExecutionPolicy Bypass -File .\derle.ps1
+.\cikti\RightMaxx-Setup.exe
 ```
 
-No administrator rights needed; it installs into `%USERPROFILE%\RightMaxx`.
+## Usage
 
-- **Remove:** `powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\RightMaxx\kaldir.ps1"`
 - **Language:** Turkish if Windows is in Turkish, otherwise English. You can also choose under RightMaxx > Dil / Language.
 - **Colour:** the tiles and the menu border use the Windows accent colour. For a colour per category, change `@renk windows` to `@renk kategori` in `menu.txt`.
 - **Add your own command:** RightMaxx > Edit this menu. It applies as soon as you save.

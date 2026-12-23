@@ -8,16 +8,26 @@ Sağ tık menüsüne tek bir **RightMaxx** alt menüsü ekler: 645 komut, seçti
 
 ## Kurulum
 
-Windows 10/11 (64 bit) ve [Rust](https://rustup.rs) gerekir. Rust'ın `x86_64-pc-windows-gnu` araç zinciriyle denendi. C# derleyicisi Windows ile gelir.
+[Son sürümden](../../releases/latest) `RightMaxx-Setup.exe` dosyasını indirip çalıştır. 64 bit Windows 10/11 gerekir (ARM desteklenmez).
+Yönetici izni istemez, `%USERPROFILE%\RightMaxx` içine kurar. Yeni sürümü de aynı şekilde kurarsın; düzenlediğin menü yedeklenir.
+
+Dosya dijital olarak imzalı değil. Bu yüzden Windows ilk açılışta "Windows kişisel bilgisayarınızı korudu" uyarısı gösterebilir.
+
+**Kaldır:** Windows Ayarlar > Uygulamalar > Yüklü uygulamalar > RightMaxx. Yedeklerin ve düzenlediğin menü silinmez.
+
+**Sessiz kurulum:** `RightMaxx-Setup.exe /sessiz [/hedef=klasör]`, kaldırmak için `/kaldir /sessiz`.
+
+### Kaynaktan derleme
+
+[Rust](https://rustup.rs) gerekir (`x86_64-pc-windows-gnu` araç zinciriyle denendi). C# derleyicisi Windows ile gelir.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\derle.ps1
-powershell -ExecutionPolicy Bypass -File .\kur.ps1
+.\cikti\RightMaxx-Setup.exe
 ```
 
-Yönetici izni gerekmez; `%USERPROFILE%\RightMaxx` içine kurulur.
+## Kullanım
 
-- **Kaldır:** `powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\RightMaxx\kaldir.ps1"`
 - **Dil:** Windows'un dili Türkçeyse Türkçe, değilse İngilizce açılır. RightMaxx > Dil / Language ile elle de seçilir.
 - **Renk:** kutular ve menü kenarlığı Windows'un vurgu rengini alır. Her kategorinin kendi rengi için `menu.txt` içinde `@renk windows` satırını `@renk kategori` yap.
 - **Kendi komutunu ekle:** RightMaxx > Bu menüyü düzenle. Kaydettiğin an geçerli olur.

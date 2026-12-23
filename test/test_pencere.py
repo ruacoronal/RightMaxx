@@ -24,6 +24,10 @@ class Is:
     def __init__(s, eylem, *p, arka=False):
         l = os.path.join(T, "l%d.txt" % time.perf_counter_ns()); open(l, "w", encoding="utf-8").write("\n".join([eylem, "arka" if arka else "secim", T, *p]) + "\n"); s.pi = PI(); si = SI(cb=C.sizeof(SI), desk=AD)
         os.environ.pop("RIGHTMAXX_TEST", None); os.environ["RIGHTMAXX_DIL"] = "tr"; os.environ["RIGHTMAXX_VERI"] = os.path.join(T, "veri"); assert k.CreateProcessW(EXE, C.create_unicode_buffer(f'"{EXE}" "@{l}"'), None, None, 0, 0, None, None, C.byref(si), C.byref(s.pi)), C.get_last_error()
+    @classmethod
+    def komut(c, exe, *a, dil="tr"):
+        s = c.__new__(c); s.pi = PI(); si = SI(cb=C.sizeof(SI), desk=AD); os.environ["RIGHTMAXX_DIL"] = dil
+        assert k.CreateProcessW(exe, C.create_unicode_buffer(" ".join(f'"{x}"' for x in (exe, *a))), None, None, 0, 0, None, None, C.byref(si), C.byref(s.pi)), C.get_last_error(); return s
     def pencere(s, sn=10, kosul=lambda h: True):
         son = time.time() + sn
         while time.time() < son:
@@ -54,5 +58,22 @@ try:
     v = os.path.join(T, "v.mp4"); ff = dict(s.strip().split("=", 1) for s in open(os.path.join(KOK, "cikti", "araclar.txt"), encoding="utf-8"))["ffmpeg"]
     subprocess.run([ff, "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=1920x1080:r=30:d=40", "-c:v", "libx264", "-preset", "ultrafast", v], creationflags=0x08000000, stdin=subprocess.DEVNULL)
     i = Is("video.cevir:h265", v); h = i.pencere(15, lambda h: any("v.mp4" in metin(x) for x in cocuk(h))); dene("uzun işte ilerleme penceresi açıldı", bool(h)); resim(h, os.path.join(cikti, "ilerleme.png")); i.tikla(h, "İptal"); dene("İptal işi durdurdu, yarım dosya kalmadı", i.bekle(15) and not os.path.exists(os.path.join(T, "v h265.mp4")), os.listdir(T))
-finally: time.sleep(.3); shutil.rmtree(T, ignore_errors=True)
+    # Kurulum penceresi: gercek menuye dokunmadan, deneme anahtarinda
+    import winreg
+    ANAHTAR = f"Software\\{AD}"; hedef = os.path.join(T, "RightMaxx"); ek = (f"/hedef={hedef}", f"/kok={ANAHTAR}\\Classes"); setup = os.path.join(KOK, "cikti", "RightMaxx-Setup.exe")
+    def anahtar(y):
+        try: winreg.CloseKey(winreg.OpenKey(winreg.HKEY_CURRENT_USER, ANAHTAR + y)); return True
+        except FileNotFoundError: return False
+    yazi = lambda h: " ".join(metin(x) for x in cocuk(h) if u.IsWindowVisible(x))
+    def bitince(i, h, s, sn=20):
+        son = time.time() + sn
+        while time.time() < son and s not in yazi(h): time.sleep(.1)
+        return s in yazi(h)
+    i = Is.komut(setup, *ek); h = i.pencere(); resim(h, os.path.join(cikti, "kur.png")); i.tikla(h, "İptal"); dene("kurulumda İptal: hiçbir şey yazılmadı", i.bekle() and not os.path.exists(hedef) and not anahtar(""))
+    i = Is.komut(setup, *ek); h = i.pencere(); i.tikla(h, "Kur"); dene("Kur düğmesi kurdu", bitince(i, h, "RightMaxx kuruldu") and os.path.exists(os.path.join(hedef, "RightMaxx.exe")) and anahtar("\\Classes\\CLSID"), yazi(h)); resim(h, os.path.join(cikti, "kuruldu.png")); i.tikla(h, "Kapat"); dene("kurulum penceresi kapandı", i.bekle())
+    i = Is.komut(setup, *ek, dil="en"); h = i.pencere(); dene("kuruluyken Update ve Remove sunuyor (İngilizce)", all(x in yazi(h) for x in ("Update", "Remove")), yazi(h)); resim(h, os.path.join(cikti, "guncelle.png")); i.tikla(h, "Cancel"); i.bekle()
+    i = Is.komut(os.path.join(hedef, "RightMaxx-Setup.exe"), "/kaldir", ek[1]); h = i.pencere(); resim(h, os.path.join(cikti, "kaldir.png")); i.tikla(h, "Kaldır"); dene("Kaldır düğmesi her şeyi sildi", bitince(i, h, "RightMaxx kaldırıldı") and not os.path.exists(hedef) and not anahtar("\\Classes\\CLSID"), yazi(h)); i.tikla(h, "Kapat"); i.bekle()
+finally:
+    subprocess.run(["reg", "delete", f"HKCU\\Software\\{AD}", "/f"], capture_output=True, creationflags=0x08000000); time.sleep(.3)
+    shutil.rmtree(T, ignore_errors=True)
 print("SONUÇ:", "TAMAM" if not hata else f"{hata} HATA"); sys.exit(bool(hata))
